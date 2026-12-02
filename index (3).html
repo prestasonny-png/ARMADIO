@@ -1,0 +1,1754 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Armadio">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAABmJLR0QA/wD/AP+gvaeTAAAVI0lEQVR4nO2dWZATR5qAs6pUh+6j1epu+qZPupumuzl9AD44bA7jAIONB1jD+MTeifCGibXnZZ93vC/74n2YiHmZHW9452E9u7OYmYnxYpvZweBjwRgbaKCh77t1l1RS1T6oWwi6VKpDUqmU+UU9NKqszF+pnz/zzz//LOzca7sBAqEWXG8BEMYGKRBCEyZBEPSWAWFgkAVCaAIpEEITSIEQmkAKhNCECU2hEVowAaRBCA2gIQyhCRNAJgihAWSBEJpACoTQBPLCEJpAXhhCE2gIQ2jCpLcApYvJTJsrXCaLGSfwZCweD0e4MJsIs4LA6y1aCYHc+Aex1foqulpczbW00778biIWD94ZW7g1snBrlAtH9BCwtEAW6B72+urGJzZafB6JMiaacrc3udubBF6Y/eHm2F8vsfOBIspYciAvDAAASKu5Yes6b1cLwDCZj2A45u1urehaOf3d4N3PLibZeIFlLFGQFwbstb6OA9sIhlbxLIbhvt52R331jY8/jUzPF0C6Ugd2L8zVVNtxaKc67UnDuB1dR/Z42pvyJ5dhgFqB3O2N7Qe2EWQeJoIEaWp9ZquzaUU+5DIS8CoQ47K37NqMEXnrAQzH2/Y9YfG681WhISD+ZqBFbxl0AMPxzoM7RB31B0hyHBeO4jghR9VwE+Fsqpm6dA2etSJI3fj6zf3Waq9EgVggNP7V1YXBu+zCopdOMLSj1udqafB2t0iMeozbWTWwavzilQJIXYrA6IUxbkfN+tVZbwvC2IUro3/5NsklMj9ORmPzg8Pzg8Mj576p37LW19uerYK6h/umL99IsLE8y12SwDgHqnukD8PFv7jACzdPn7t79uID2pMJF47e+uTczU++EHjx/3wETVWv68qfvCUNdApEWs2ezpXZ7t7585fTV27IqWf68o07n36Z7a6no1mtgAYDOgXydrfiWabD84PDE9/+IL+qia+vLtweEb1l8boYt1OtjEYCFwCA6vK0N4p2BJ9M3v7TXwVBUFTb3bNfZetZV2u97l+2CBdc0XiTmbGt8Inemrl6MxYIKq0wPDUbmZkXXfsxexww9C1cXpi9pjJbtHTq0g11XeEfGhVVINJqgaFv4ZoDZVv7SUTZ0NikujpjgbDo57Tdoq5CYwGXAjFuh+jnwbHpbD55TvgsDj9OkeoqNBZwKRDttIl+zs4uqK6TtDCin3NhVnWdBgKuDWUELb5tgw2EVfeDOUv0lItEYOhbuCwQTop/Xz6Rdd1ZGoI0uZvrRG/Fg1DsmDYBmM5I5Lmk6OdchFXXD9VruwmGEr3lvzMGQ9/CZYH8d8eWf8gn+eCIGhfMWu2tf7Rf9BafTPpvi7RVfsClQKP/ezkeenBkGfnLt1w4qrQqq8/TdWgnbiJE7/qHxpMcp1ZMI0Ec64NoQ1mS4+auDzFuB+NyYBgWD0XunP1q9MJ3SuvxtDV2HtxBmsX9LwDA4OnPsq0PlRnQbShjF4I//PaPBEmazJSK35ggTQ1b169Y1yWRADR/azgwrHJZ0nBAp0ApkhynYoix1/ra9m41S4bZk1xiKPs2j/IDrliYejCsYctA3UN9GJ4j8/DmJ+ciU+qXJQ0HXNF4deAE3rpna2V3a86SY+cvy9yPVjZAOoTJhyBNqw7tdDbmTvgaPX9p6NMLRRGqhIArlKEUDANtzzyeU3sEXhg6e3H0/KViyVVCIAskRXXfqoqOHAnLXDh67XefLgxBsWy4HKRAWTExdOMTG6TLzF4bGjxzTsU6ZNmAvLCs1KztMtHica7USVNDf76gaBN+WYIsUFZ8q7OmDkam569+dIb1h4orUSmC3HhxzB6n2SO+fTE8NXf51/+VhCPxNCfICxPHWpM1c/7Gf38OSdqyHOCKxssnW7wiOucPjk0VXZzSBSmQOKYsO50jszCeYycB8sLEyXaAS5KNox7LBFkgcbAsuzVUZ/+UK2gSLQ6fFD9ijE8iDboP5MaLE56Yyf456rF7oCFMnMkrN1j/g2ctsP7gJGS7NXKCFEicZJy78uHp0NRc+pPQ1NyVD08n41BslZcP9ocjT+gtQwmDYY5aH2W3xoPhwOgUDHleSkGxMEkEIaAqZQwekBcmBU7gjroq0mbhQpHAyGQ21wxmkAXKirezue3pRyibNfXPeDBy/ZMvZq8N6S1XaYEm0eJ4O5u7n9ue1h4AAGW3dB/c6YXyjSoSoHUgEXACb3v6keWpgxgGWnc9Ojt4R+DRWLYIioWJ4KitzrQ9mdB2q6Ouyn9nvOhClShoCBOBcohrTwraLnUXNpAXJoJ0znwsqP44s/IDWSARAiMT2c4XiwVCfmgOTpADUiAR+CR//fQXy5edBQHcOH0OzaAzQQokzsy129//+x9iwXtjWSwQ+v6jMzPX0TrQfcB1RqIiZn68NXt9yNlQTdks8WDYPzyJbM9y0CRaCoHn52HNWZYJGsIQmoAxFuZc2d77yjtmX/XI2TM//Ou/CBoGcQzDVh15o+6xp6JTE5d/+U/+W9fzKqkBgNEC9b56ylbXSFB04459Ves3a6mqav3mxh37CIq21TX2vnoqfzIaBhgVyOKrSf/tXJk1AV4OmY9nVgsPMMbCYgtz5sqq1N9mj1dLD5grKjOqnYWwM00CfF86OjuVViDa7dXSA4z7Xgp9dHYKws6EcQhj5++l7JgrxN+AKRMm43F2TjwTqLyBUoFmp9N/M54KDFPZCRiG065773qKzk1LFi9PoFSgDAuEESbKqfL93JTThZvuvZYwhiwQJGRaIAAA41E5ij0w/EVnYbRAMHph0ftNhdnt9QvXVNSTOYNenAPB15kwxsKis/edEEVXVKrrBCbDh1/ywqADxk31cf8Cn+DS0xfG41XXCYy7Iv03n+DiAT+EnQlXLIy02Gy1DQRNc6FQ2oGyVteqq82S8SAXDFZ0r0nGYqHRu1wEotNbYVEgxlPRdfRkzYYty2+527vU1elp707/Tbs9G9/7Rerv8QufX/31B+zcrFphjQQUXhhOUpvee19UewAAtMNduXqt0jore9dRDpforZoNWza+9z5OZj2kvJwgDnc36i1DwalZv7lx2x6JAr7+jbM/fiffD3e3d697+x8ISvwt9AAAyu4M3h0KjpT//lcoLFA68pUN0mrf9PNfND+9H8NzdAiG4yufPrDp5/9IWu0aGy0PoJgDsbO5T3YmKLr76BtN2/cN/fHjiYvnllsjc0Vl9fpHm3Y8a63O/e4wmY2WAVC48aHxYZklrdUruo+d7D52MjozGRof4cLBlH2y1dSZvcosSmh8GIa+hcIChSdGgSBIvGd5OWZvlVKNuQ9BCI+PqH/cOEAxB0pEI+zCnIyCeYOdn02wULxEzARJWlhofCRz4bgIzUHSsVBYIABAeOxuMZsLFbc5HYFFgULFnZFAMgGCSYHG5DpieWoOFgWCwo0HAIRle/J5ITRxF5KOhWU/UHh6guc4nCRllNUKz3GR6UlIOhaWHYlCkg9PjtnrihH4C0+MCtCcKA3LHEjRerRRGioFIFKgonlGRfb49AUiBSqaI1Zkj09fYFKg4g1hEFkgiHLjg0WzQOPD8PQqLF4YACAe8MeDfsquMg9VbitBfzzgL2gTJQVEQ1hxBheoJkAQKlDBf12ofHj4FGhU8tflE7JqkSyGLFA5Iz2ExSe+SgZz/PzJ0Bg3+bVUE9CEUVPAEgtLEZQeX4QEN/k1H5kiK9cAfNlmXyHJzXyf9N/CzV7xx5eagKpL4Tqp3oRz8eH/4eMBiW+dDA6n7JCQ5OKBWQAA5ajAiHtRWD46ww5+LPIkhuGUkyA4qLoUoiGMIE19Lz7Fx/xyfmBB4MMTgzH/ZMw/GZ4YFAQZwVFB4GML/YefJkgoUhVSQKRAVp+HzvIewuUI8RjPxVN/81xciMdkPkjbrVafR62MxgMiBYrOBwVe7uCCkxSGE6m/MZyQn+guCCAyC9FCIkyTaJzEXV1C8BqQMx7hhNnXFJsfBwCj3dVgSZlygBGkb7Wttmn+ppojz4wIRKP1queP074OoaJZiAdE95tyM1eEmB8zmQlPB05aKQAsGXeFRCQxd13gwhjtJL09Yi1gGOXACKr/9VNn332dT8pbVTI4sMTC7LUNTdv2AAAwgsKy+OEYTuL2enEfHgAAAGGr42a+F+IB3FwpWiCFs7Glde+h6//xYZ5kL2lg2VTfc+wNnMhhbklvL0Y7pEpgBFnZK8QCOZtbdfCl8YvngiN3FAtqNKCYRFf29FcPbMpZLIf2KCmGk2Tfy28rysY3KOWvQBiG9xx9Q8WDgsAHpoYDU8OyFoGW4e3ua3pyt4oHjUX5e2GNT+5yqXqnE8eGY+EFAABjd1HmHMdJidJz9PWJb85Hy/oE+zK3QCbG3HXohHQZNjjHBkXO7ki/yVD0lYbZnsqEtNh6T/xMibzGo8y9sPZnX2TcUuvC8WgwODMKACBImmTkrlNzbDj1FG4ipY1T7cYtK9ZvHrvwhULBDUM5WyBzRWXbnoPSZdjgfOoP3KTgUNV04fTjEvS98jZpUzMCGoJyVqCeI68SNCNRQOCT8UgQAEAyVsKkIOuZMJEpcxWPBAU+KV2YcXt6fvKK/MqNBQ6AUJaXa2Vb3aNPSn/5WNif8rAYm+Kd9rTNuRiAj+SOfDVv21vZ0697nxTiwvUXoTBX70tv5XyTHBtaAKkIhEWxAjFWF4ZhAAA2uJC7NIb1v/p3OEnp3i15v8pzCKt76DFv1xrpMnwiwbERAABttudcpF4OhhOp6TPHhvkEl7O8bUV953PHlLZS+uD663C+L5wgu198Nec3Z8PzAAgAANou/saCnNA211JVMowQAB3PvuhqbtO9f/Lc2+r6rpRp3X3AVpP7BTyx0EKmIVEBZbGn9gyxody+GAAAI4iB197JeRi+sSirLwMAoGyOjv0/yVksEYsm4iwAgLY6Nb101+oEACTjsVRtOXG3drbuPqCuudKk3CbRXYdPULbcwc7Y0qDDWFWOX0uPL86+Y/KMEACg+/DLlqoVundUvq6ycuPttfXN2/fK+RXZsD+1jkya5a4+i0KabakFJDa8AICsRX2CZtaePAUwoHt35eUqqyGs96U35fhTcTaU8psYmybzkyI1leYTiTgbkfmIr2egccsO7U2XAuXjhfl6BmoGHpLznWNLKze0tvErBWN1L1UrdxQDAKw5/hbtcOneadqvMrFAGIb3Hjspp6Qg8LFIAABgos0mSirQIROCok20GQAQiwTk7xyi7M41x/9We+u6UyYK1LRtt6tF1qafeCSQil5pnD5nkqpK4JPxSO7drmkatmyvWfdwvmTQi3LwwgjG3P1Cjk0/adi8jl+LVdlcAMgOa2TQ/8rbhNmiewdqucrBAnXuPyLzTTx8MhFnQwAAymzDTXlLacIJE2W2Lk7PlWTzWCqreg6/nC8xdMHwbry5wtu+N8emnzSx8GJiPJ0P/yuTxQoFIRZWlpbaunt/RWeP7t2o+jK8F9Z79HXpTT+ZpNYPMQynlYffpaEtzlSMIiYvLpYGw/C1r72DE6TuPanuMvYQ5m5pr9+8TWbhJBdPhd8piyPvASkMxymzAwDAsZEkJ/ckhhTOxpWdMsIvpYmxFajvxM/kR7LSIU/G7i6EMMxSVH9xm5ESVj131FHfVAChCo6BvbC6hx/Pueknk9TgghMEJXvzvCIoxpZaB1c6iqUOA1n35rsAM97PYVQLhJvI1Udek1+eY8NJLr7ovRcoYRTDFoPzS2OlIio6ulfu3FcQwQqJURWobc9zcjb9pEk7R4ytIOPXUuWupeYUhDXS9B59zVwhdWxDCYIDQTDcRdnsq/YfUfAtl7xrgqRSYYcCYaItBEkDANiQ1DGM2SAt1nVvnNK9exVdhrRAPYdfpuyyDkJIEY8GU+t7BTU/KVJGSOAT8WhIxeM1ax+qf/jxAshVKIw3a7PXNa7c+YyiL5l2i/IYvsgGvaSjMve5Lqf/lbdJm133fi7bSfSa428pSqK4L3tQ9lGHqlGUcygK4/aseenNAohWEAymQFWrB1aslbXpJ42W7EF1KMo5FGXlk7uretflW66CYCQFwjBcxX9NLdmD6lCWcygKhq1/8+9NTAHn+/nCSLGw5m173C0dir6exuxBdSjNORTFWlXTdfAl3fs852WYaLyJMfcc/qnSn0F79qA6lOYcitL57Avu1g7de176MowXtuq5I2aPrE0/mWjPHlSH0pxDUTCC2PDWe5jJpHvnS1zGmANZvJUdzzyv9Km8ZA+qQ0XOoSiu5tb2vYfyKlqeMYYCrTl2Uv6mnzT5yh5Uh4qcQ1FWv/iyraYuT0LlHwMokLulo2GL3E0/meQre1AdKnIORSEoesOb75bsicEG8MIGfqpg00+a/GYPqkNFzqEovtX9zY/v0v2HEL1K3QLVP/JEZXefigfT2YPpxL/ioy7nUJT+E28xLt2+iAS4/vFcyavnsNx8nQfgE/FU9iBB0fnuNLmkcw5TwmiBsju6nz+u+8+x/CppC2SvqXM2NKt71uattbh8jsr6fAulDEdlvcXls3kVbF3KRu3GzfmQKM+U9OuecFLByakPQJC01V2lpXVsad6KaZjAahcjDa7kHNmiUdIWKDB8x3/3tl6tk4yVtrpoq0v+AeQFZeT8Z3qLIAJxoG2F3jJkRxAmLl2s6l3HOHWYP2IYRludtNWpxQLli5Evv7j4wfs8pzKyVjiw3+xaq7cMOcAIomr1gKuppemxnR7ZwVSeiw+f/7x+0xb5rzudu3kNAFBSTYyc/3zi0sXpH76bv3ld5iNFxgAKlAYjiM5nnu85fII0W6RLTl359sIH7weGhxz1TRtOnvL19EuX56KRK//2qx//8yMAQDGa2PfC6heOmySbiIcCX//yn29/+ol0tbqD/WbXgN4yKIOy2luferZl+x57bcMDtxIxdvyb89d+99HU9/+X+bmvu69j3/M1A5tMy+IhwdG7N//0+8EzH8fDwaI2YXO07drfsn2vrfrBKUR4enLwzMfXf/9bLhKW3Su6YTwFSmOtqqlo6zK7PQTFsP758OTY9I9X0i97Xw5OUpWdPdaqFYzTnYyz0fm52RtXw5Pj+jZhr22oaO1kXB4Mx9iFhflb1xbu3JLdB/pjYAVClAJl/r4wRKEp/1deIgpKSS8kIkofpEAITZi07HVCIJAFQmgCeWEITSAvDKEJNIQhNIEUCKEJpEAITSAFQmjCJCg/yg+BSIMsEEITSIEQmvh/Nb3iLOEC96MAAAAASUVORK5CYII=">
+<meta name="theme-color" content="#f5efe7">
+<title>Armadio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f5efe7; --paper:#fffdf9; --ink:#2a2420; --muted:#7d716a; --line:#e6dccf;
+    --accent:#b4553a; --soft:#efe5d9; --heart:#d6455d;
+    --radius:18px; --shadow:0 1px 2px rgba(60,40,20,.06),0 6px 20px rgba(60,40,20,.07);
+    --safe-b:env(safe-area-inset-bottom); --safe-t:env(safe-area-inset-top);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;min-height:100vh;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
+  button,input,select{font:inherit;color:inherit}
+  button{cursor:pointer}
+  .wrap{max-width:560px;margin:0 auto;padding:calc(var(--safe-t) + 16px) calc(env(safe-area-inset-right) + 16px) calc(var(--safe-b) + 110px) calc(env(safe-area-inset-left) + 16px)}
+  header{margin-bottom:16px}
+  .brand h1{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:30px;letter-spacing:-.02em;margin:0;line-height:1.05}
+  .brand p{margin:4px 0 0;color:var(--muted);font-size:14px}
+  .ser{font-family:Fraunces,Georgia,serif;font-weight:500}
+
+  /* tab bar iOS */
+  nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:15;display:flex;align-items:flex-end;background:rgba(255,253,249,.9);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-top:1px solid var(--line);padding:6px calc(env(safe-area-inset-right) + 6px) calc(var(--safe-b) + 6px) calc(env(safe-area-inset-left) + 6px)}
+  nav.tabs button{flex:1;border:0;background:transparent;padding:4px 0;font-size:10.5px;font-weight:600;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:2px;min-height:48px;justify-content:center}
+  nav.tabs button i{font-style:normal;font-size:21px;line-height:1}
+  nav.tabs button.on{color:var(--accent)}
+  nav.tabs button.cam i{width:56px;height:56px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;margin-top:-26px;box-shadow:0 6px 16px rgba(180,85,58,.4);border:4px solid var(--bg)}
+  nav.tabs button.cam{color:var(--accent)}
+
+  .banner{background:#fbf3df;border:1px solid #eedcb0;color:#6b5420;padding:9px 14px;border-radius:12px;margin-bottom:14px;font-size:14px}
+  .toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}
+  .chips.scroll{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -16px;padding:0 16px 2px}
+  .chips.scroll::-webkit-scrollbar{display:none}
+  .chips.scroll .chip{flex:none}
+  .trend{font-size:13px;font-weight:600;color:#8a5a12;background:#fbf0d9;border-radius:10px;padding:6px 10px;align-self:flex-start}
+  a.btn{text-decoration:none;display:inline-flex;align-items:center;justify-content:center;color:var(--ink)}
+  .chip{border:1px solid var(--line);background:var(--paper);padding:8px 13px;min-height:40px;border-radius:999px;font-size:14px;color:var(--ink)}
+  .chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+  .spacer{flex:1}
+  .btn{border:1px solid var(--line);background:var(--paper);padding:11px 16px;min-height:46px;border-radius:14px;font-weight:600;font-size:15px}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .btn.ghost{background:transparent}
+  .btn.sm{min-height:38px;padding:7px 12px;font-size:14px;border-radius:12px}
+  .btn.danger{color:#a3321f;border-color:#e9c3b8}
+  .btn.danger.armed{background:#a3321f;color:#fff;border-color:#a3321f}
+  .btn.heart.on{color:var(--heart);border-color:#f0c2ca;background:#fff4f6}
+  .btn:disabled{opacity:.5;cursor:default}
+  .seg{display:flex;background:var(--soft);border-radius:12px;padding:3px;margin-bottom:14px}
+  .seg button{flex:1;border:0;background:transparent;padding:8px 4px;border-radius:10px;font-size:14px;font-weight:600;color:var(--muted)}
+  .seg button.on{background:var(--paper);color:var(--ink);box-shadow:var(--shadow)}
+
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  .card{background:var(--paper);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:transform .12s;position:relative}
+  .card:active{transform:scale(.98)}
+  .tile{aspect-ratio:1/1;position:relative;display:flex;align-items:center;justify-content:center;font-size:44px;overflow:hidden;background:var(--soft)}
+  .tile img{width:100%;height:100%;object-fit:cover;display:block}
+  .tile img.cut{object-fit:contain;padding:7%}
+  .card.washing .tile{opacity:.45}
+  .wash{position:absolute;top:8px;left:8px;background:rgba(255,255,255,.94);border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700;color:#2f6b8f}
+  .cardrow{display:flex;gap:6px;margin:0 10px 10px}
+  .card .cardrow .match{margin:0;flex:1;min-width:0;white-space:nowrap;padding:6px 4px}
+  .btn.vote.on{background:var(--ink);border-color:var(--ink);color:#fff}
+  .trend.liked{color:#7a5b00;background:#fff4c7}
+  .banner.festa{background:#fdeef2;border-color:#f3c3d0;color:#8a2a45;font-weight:600}
+  .banner .bact{display:flex;gap:8px;margin-top:8px}
+  .tile.portrait{aspect-ratio:3/4}
+  .badge{position:absolute;top:8px;right:8px;background:rgba(255,255,255,.92);border:0;border-radius:999px;min-width:32px;height:32px;display:flex;align-items:center;justify-content:center;font-size:16px;color:var(--heart);padding:0 6px}
+  .pattern{background:repeating-linear-gradient(45deg,#e07a2f 0 10px,#2c5fb3 10px 20px,#e9c33f 20px 30px,#f7f5f0 30px 40px)!important}
+  .meta{padding:10px 12px 12px;display:flex;flex-direction:column;gap:3px}
+  .meta b{font-weight:600;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .meta small{color:var(--muted);display:flex;align-items:center;gap:6px;font-size:12.5px}
+  .dot{width:11px;height:11px;border-radius:50%;border:1px solid rgba(0,0,0,.15);display:inline-block;flex:none}
+  .card .match{margin:0 10px 10px;border:1px dashed var(--line);background:transparent;border-radius:10px;padding:6px;min-height:36px;font-size:13px;color:var(--muted)}
+  .empty{background:var(--paper);border-radius:var(--radius);padding:34px 22px;text-align:center;box-shadow:var(--shadow)}
+  .empty .big{font-size:46px;margin-bottom:6px}
+  .empty h2{font-family:Fraunces,Georgia,serif;font-weight:500;margin:0 0 8px}
+  .empty p{color:var(--muted);max-width:420px;margin:0 auto 18px}
+  .panel{background:var(--paper);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px;margin-bottom:16px}
+  .panel h3{margin:0 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:700}
+  .panel .sec+.sec{margin-top:16px}
+  .weather{display:flex;align-items:center;gap:14px}
+  .temp{font-family:Fraunces,Georgia,serif;font-size:40px;font-weight:500;min-width:84px;line-height:1}
+  input[type=range]{flex:1;accent-color:var(--accent);height:30px}
+  .tip{background:var(--soft);border-radius:12px;padding:9px 12px;font-size:14px;margin-top:12px}
+  .anchor{display:inline-flex;align-items:center;gap:8px;background:var(--soft);border-radius:999px;padding:4px 6px 4px 12px;font-size:14px}
+  .anchor button{border:0;background:var(--paper);border-radius:999px;width:28px;height:28px}
+  .outfits{display:grid;grid-template-columns:1fr;gap:14px}
+  .outfit{background:var(--paper);border-radius:var(--radius);box-shadow:var(--shadow);padding:14px;display:flex;flex-direction:column;gap:12px}
+  .flat{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .flat .tile{border-radius:12px;font-size:30px}
+  .flat .lbl{font-size:12px;color:var(--muted);margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .palette{display:flex;height:10px;border-radius:999px;overflow:hidden;border:1px solid var(--line)}
+  .palette span{flex:1}
+  .why{font-family:Fraunces,Georgia,serif;font-size:17px;line-height:1.3;margin:0}
+  .tags{color:var(--muted);font-size:13px}
+  .actions{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+  .note{color:var(--muted);font-size:14px;margin:4px 0 14px}
+  .h2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:20px;margin:22px 0 10px}
+
+  /* calendario */
+  .calhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+  .calhead h2{font-family:Fraunces,Georgia,serif;font-weight:500;margin:0;font-size:22px;text-transform:capitalize}
+  .calhead button{border:0;background:var(--paper);box-shadow:var(--shadow);width:40px;height:40px;border-radius:50%;font-size:18px}
+  .cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+  .cal .wd{text-align:center;font-size:11px;color:var(--muted);font-weight:700;padding-bottom:2px}
+  .day{aspect-ratio:3/4;border-radius:10px;background:var(--paper);border:0;padding:0;position:relative;overflow:hidden;box-shadow:0 1px 2px rgba(60,40,20,.06)}
+  .day .n{position:absolute;top:3px;left:5px;font-size:11px;font-weight:700;z-index:2;color:var(--ink);text-shadow:0 0 3px #fff}
+  .day.other{visibility:hidden}
+  .day.today{outline:2px solid var(--accent);outline-offset:-2px}
+  .day img{width:100%;height:100%;object-fit:cover;display:block}
+  .day .stripes{position:absolute;inset:0;display:flex;flex-direction:column}
+  .day .stripes span{flex:1}
+  .stats{display:flex;gap:10px;margin-top:14px}
+  .stat{flex:1;background:var(--paper);border-radius:14px;box-shadow:var(--shadow);padding:12px;text-align:center}
+  .stat b{display:block;font-family:Fraunces,Georgia,serif;font-size:26px;font-weight:500}
+  .stat span{font-size:12px;color:var(--muted)}
+  .picker{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .picker button{border:2px solid transparent;padding:0;border-radius:12px;overflow:hidden;background:var(--soft)}
+
+  /* fogli (bottom sheet) */
+  .scrim{position:fixed;inset:0;background:rgba(30,20,15,.45);display:flex;align-items:flex-end;justify-content:center;padding-top:calc(var(--safe-t) + 24px);z-index:20;animation:fade .2s}
+  @keyframes fade{from{opacity:0}}
+  @keyframes up{from{transform:translateY(100%)}}
+  .modal{background:var(--paper);border-radius:22px 22px 0 0;width:100%;max-width:560px;max-height:100%;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:10px calc(env(safe-area-inset-right) + 20px) calc(var(--safe-b) + 18px) calc(env(safe-area-inset-left) + 20px);box-shadow:0 -10px 40px rgba(0,0,0,.2);animation:up .28s cubic-bezier(.2,.8,.2,1)}
+  .grabber{width:38px;height:5px;border-radius:3px;background:var(--line);margin:0 auto 14px}
+  .modal h2{font-family:Fraunces,Georgia,serif;font-weight:500;margin:0 0 14px;font-size:24px}
+  .field{margin-bottom:16px}
+  .field>label,.field>.lab{display:block;font-weight:600;font-size:13px;margin-bottom:6px}
+  .field input[type=text]{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:#fff;font-size:16px;-webkit-appearance:none}
+  .photo{display:flex;gap:14px;align-items:center}
+  .photo .tile{width:96px;height:96px;border-radius:14px;flex:none;font-size:34px;cursor:pointer;border:2px dashed var(--line)}
+  .swatches{display:flex;flex-wrap:wrap;gap:8px}
+  .sw{width:40px;height:40px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line);padding:0}
+  .sw.on{box-shadow:0 0 0 2px var(--ink)}
+  .hint{color:var(--muted);font-size:12px;margin-top:4px}
+  .foot{display:flex;gap:8px;align-items:center;position:sticky;bottom:calc(-1 * var(--safe-b) - 18px);background:var(--paper);padding:12px 0 4px}
+  .bigphoto{width:100%;max-height:52vh;object-fit:contain;border-radius:16px;background:var(--soft);display:block;margin-bottom:14px}
+  .stack{display:flex;flex-direction:column;gap:8px}
+  .mascot-room{height:150px}
+
+  .toast{position:fixed;left:50%;top:calc(var(--safe-t) + 14px);transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:12px;font-size:14px;z-index:40;box-shadow:var(--shadow);white-space:nowrap}
+  .loading{color:var(--muted);padding:40px;text-align:center}
+  .wx{display:flex;align-items:center;gap:12px}
+  .wx .ic{font-size:44px;line-height:1}
+  .wx .info{flex:1;min-width:0}
+  .wx .place{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .wx .det{font-size:13px;color:var(--muted)}
+  .iconbtn{border:0;background:var(--soft);width:40px;height:40px;border-radius:50%;font-size:17px;flex:none}
+  .linkbtn{border:0;background:none;color:var(--accent);font-weight:600;padding:6px 0;font-size:14px}
+  .results{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+  .spin{display:inline-block;animation:sp 1s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+
+  /* personaggio */
+  #mascot{position:fixed;left:calc(env(safe-area-inset-left) + 6px);bottom:calc(var(--safe-b) + 66px);z-index:35;display:flex;align-items:flex-end;gap:2px;pointer-events:none;max-width:calc(100vw - 20px)}
+  #mascot .who{width:104px;flex:none;animation:pop .55s cubic-bezier(.3,1.5,.5,1) both,bob 2.4s ease-in-out .6s infinite;transform-origin:50% 100%;filter:drop-shadow(0 6px 10px rgba(60,40,20,.25))}
+  #mascot .who svg{display:block;width:100%;height:auto}
+  #mascot .eyes{transform-origin:60px 64px;animation:blink 3.6s infinite}
+  #mascot .bubble{pointer-events:auto;position:relative;background:#fff;color:var(--ink);border-radius:18px;padding:12px 14px;margin-bottom:62px;font-size:15px;line-height:1.35;font-weight:600;box-shadow:0 8px 24px rgba(60,40,20,.18);max-width:230px;animation:pop .45s cubic-bezier(.3,1.5,.5,1) .25s both;transform-origin:0 100%}
+  #mascot .bubble:before{content:"";position:absolute;left:-7px;bottom:14px;border:8px solid transparent;border-right-color:#fff;border-left:0}
+  #mascot .hearts{position:absolute;left:70px;bottom:100px;pointer-events:none}
+  #mascot .hearts span{position:absolute;font-size:18px;animation:float 2.2s ease-out forwards;opacity:0}
+  #mascot.out .who,#mascot.out .bubble{animation:leave .35s ease-in forwards}
+  @keyframes pop{from{transform:translateY(40px) scale(.6);opacity:0}}
+  @keyframes bob{50%{transform:translateY(-4px) rotate(-2deg)}}
+  @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+  @keyframes float{0%{opacity:0;transform:translate(0,0) scale(.6)}15%{opacity:1}100%{opacity:0;transform:translate(var(--dx),-90px) scale(1.15)}}
+  @keyframes leave{to{transform:translateY(60px) scale(.7);opacity:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="brand" style="display:flex;align-items:flex-start;gap:10px"><div style="flex:1;min-width:0"><h1 id="title">Armadio</h1><p id="count">Il tuo guardaroba, abbinato per te</p></div><button id="gear" aria-label="Impostazioni" style="border:0;background:var(--paper);box-shadow:var(--shadow);width:42px;height:42px;border-radius:50%;font-size:19px;flex:none">⚙️</button></header>
+  <div id="banner"></div>
+  <main id="main"><div class="loading">Apro l'armadio…</div></main>
+</div>
+<nav class="tabs" id="tabs"></nav>
+<input type="file" id="lookInput" accept="image/*" style="display:none">
+<div id="modalRoot"></div>
+<div id="mascotRoot"></div>
+<div id="toastRoot"></div>
+
+<script>
+/* ================= costanti ================= */
+const MASCOT_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140"> <path d="M14 140 C16 116 34 106 60 106 C86 106 104 116 106 140 Z" fill="#b4553a"/> <path d="M46 106 L60 122 L74 106 Z" fill="#8f3f29"/> <path d="M49 92 L49 110 C54 116 66 116 71 110 L71 92 Z" fill="#efc2a8"/> <path d="M49 100 C55 105 65 105 71 100 L71 96 L49 96 Z" fill="#e2ac90"/> <ellipse cx="28.5" cy="70" rx="6" ry="8" fill="#f4cfb8"/> <ellipse cx="91.5" cy="70" rx="6" ry="8" fill="#f4cfb8"/> <ellipse cx="29.5" cy="70" rx="2.6" ry="4.2" fill="#e5b097"/> <ellipse cx="90.5" cy="70" rx="2.6" ry="4.2" fill="#e5b097"/> <path d="M30 60 C30 34 44 26 60 26 C76 26 90 34 90 60 C90 80 84 94 72 100 C66 103 54 103 48 100 C36 94 30 80 30 60 Z" fill="#f8d9c4"/> <path d="M30.5 62 C30 48 33 40 38 36 L40 52 C36 54 33 58 32.5 66 Z" fill="#2b211c" opacity=".55"/> <path d="M89.5 62 C90 48 87 40 82 36 L80 52 C84 54 87 58 87.5 66 Z" fill="#2b211c" opacity=".55"/> <path d="M33 47 C28 30 42 14 59 14 C76 13 92 23 88 44 L84 40 L82 47 L77 41 L74 49 L69 42 L65 50 L61 43 L56 51 L53 43 L48 50 L46 42 L41 49 L39 42 Z" fill="#2b211c"/> <path d="M41 25 C46 21 52 19 57 20 M63 18 C69 18 75 21 80 26 M45 33 C50 29 56 28 61 30 M66 29 C71 29 77 32 82 37 M52 38 C56 36 60 36 63 37" stroke="#4d3d33" stroke-width="1.8" fill="none" stroke-linecap="round"/> <path d="M40 55 C44 51 50 51 54 53.5" stroke="#2b211c" stroke-width="3.6" fill="none" stroke-linecap="round"/> <path d="M66 53.5 C70 51 76 51 80 55" stroke="#2b211c" stroke-width="3.6" fill="none" stroke-linecap="round"/> <g class="eyes"> <ellipse cx="47" cy="64" rx="6" ry="6.8" fill="#fff"/> <ellipse cx="73" cy="64" rx="6" ry="6.8" fill="#fff"/> <circle cx="48" cy="65" r="3.9" fill="#3b2a20"/> <circle cx="74" cy="65" r="3.9" fill="#3b2a20"/> <circle cx="49.4" cy="63.4" r="1.4" fill="#fff"/> <circle cx="75.4" cy="63.4" r="1.4" fill="#fff"/> </g> <ellipse cx="39" cy="77" rx="5" ry="3" fill="#f2a08f" opacity=".55"/> <ellipse cx="81" cy="77" rx="5" ry="3" fill="#f2a08f" opacity=".55"/> <path d="M60.5 70 C59 73.5 58.5 75.5 60.5 76.6 C61.8 77.2 63 76.8 63.6 76" stroke="#d99a7f" stroke-width="2" fill="none" stroke-linecap="round"/> <path d="M50 92 C52 99 56 102 60 102 C64 102 68 99 70 92 C66 95 63 96 60 96 C57 96 54 95 50 92 Z" fill="#2b211c"/> <path d="M50 84 C54 91 66 91 70 84 C66 86 54 86 50 84 Z" fill="#7a2e22"/> <path d="M52.5 85.2 C56 86.6 64 86.6 67.5 85.2 L67 86.8 C63 88 57 88 53 86.8 Z" fill="#fff"/> <path d="M47 83.5 C50 79 55 79 60 81 C65 79 70 79 73 83.5 C69 82.5 65 83 60 84 C55 83 51 82.5 47 83.5 Z" fill="#2b211c"/> <path d="M57.5 90.5 L62.5 90.5 L60 94.5 Z" fill="#2b211c"/> </svg>`;
+const NICK = ['patata','amore','principessa'];
+const LOOK_COMPLIMENTS = [
+  'Wow {n}, oggi sei uno spettacolo! 😍',
+  'Questo look ti sta d\'incanto, {n}!',
+  'Ma chi è questa modella? Ah, sei tu {n}! 🔥',
+  'Con questo outfit fermi il traffico, {n} 🚦',
+  'Sei bellissima, {n}. Come sempre, ma oggi di più.',
+  'Questi colori su di te sono perfetti 🎨',
+  'Ok {n}, lo ammetto: sei la più bella del mondo.',
+  'Questa va dritta nei preferiti! ⭐',
+  '{n}, sei elegante anche quando non ci provi.',
+  'Ma come fai a stare così bene con tutto?',
+  'Foto da copertina, {n}! 📸',
+  'Mi hai lasciato senza parole… quasi. Sei stupenda!',
+  'Il mio cuore ha appena fatto una capriola 💘',
+  'Se l\'eleganza fosse una persona, saresti tu, {n}.',
+  '10 e lode, {n}! Non si discute.',
+  'Oggi brilli più del sole ☀️',
+  'Che stile, {n}! Le passerelle ti aspettano.',
+  'Fortunato io che ti vedo così 🥰',
+  'Approvato al 1000%, {n}! 👌',
+  'Attenzione: livello di bellezza fuori scala 📈',
+  'Sei la mia preferita, {n}. Sempre. 💛',
+  'Principessa, oggi il regno è tutto tuo 👑',
+];
+const ITEM_COMPLIMENTS = [
+  'Bel pezzo, {n}! Ci vedo già un outfit 😉',
+  'Questo capo con te farà faville ✨',
+  'Hai proprio gusto, {n}!',
+  'Aggiunto! Il tuo armadio è sempre più bello.',
+  'Su di te starà benissimo, ne sono sicuro 😍',
+  'Ottima scelta, {n}! 👏',
+];
+
+const CATS = [
+  {id:'top',   label:'Sopra',      icon:'👕', hint:'maglie, camicie, felpe'},
+  {id:'bottom',label:'Sotto',      icon:'👖', hint:'pantaloni, gonne, shorts'},
+  {id:'dress', label:'Vestiti',    icon:'👗', hint:'abiti, tute intere'},
+  {id:'outer', label:'Capispalla', icon:'🧥', hint:'giacche, cappotti'},
+  {id:'shoes', label:'Scarpe',     icon:'👟', hint:''},
+  {id:'acc',   label:'Accessori',  icon:'👜', hint:'borse, cinture, sciarpe'},
+];
+const CAT = Object.fromEntries(CATS.map(c=>[c.id,c]));
+const COLORS = [
+  {id:'nero',hex:'#1c1c1c',name:'nero',neutral:true},
+  {id:'bianco',hex:'#f7f5f0',name:'bianco',neutral:true},
+  {id:'grigio',hex:'#9a9a9a',name:'grigio',neutral:true},
+  {id:'beige',hex:'#d9c7a7',name:'beige',neutral:true},
+  {id:'cammello',hex:'#b98a5a',name:'cammello',neutral:true},
+  {id:'marrone',hex:'#6b4a32',name:'marrone',neutral:true},
+  {id:'navy',hex:'#1f2d4d',name:'blu navy',neutral:true},
+  {id:'denim',hex:'#4a6a91',name:'denim',neutral:true},
+  {id:'rosso',hex:'#c0392b',name:'rosso',hue:2},
+  {id:'bordeaux',hex:'#6e1f2e',name:'bordeaux',hue:348},
+  {id:'rosa',hex:'#e8a3b5',name:'rosa',hue:340},
+  {id:'arancione',hex:'#e07a2f',name:'arancione',hue:25},
+  {id:'giallo',hex:'#e9c33f',name:'giallo',hue:48},
+  {id:'oliva',hex:'#6b7a3a',name:'verde oliva',hue:75},
+  {id:'verde',hex:'#2e8b57',name:'verde',hue:145},
+  {id:'azzurro',hex:'#8fbbe0',name:'azzurro',hue:205},
+  {id:'blu',hex:'#2c5fb3',name:'blu',hue:220},
+  {id:'viola',hex:'#7a4ea3',name:'viola',hue:275},
+  {id:'melanzana',hex:'#4b2a45',name:'melanzana',hue:315},
+  {id:'gialloburro',hex:'#f1dc9c',name:'giallo burro',hue:50},
+  {id:'ocra',hex:'#c8922e',name:'ocra',hue:40},
+  {id:'verdebottiglia',hex:'#1f4d3a',name:'verde bottiglia',hue:155},
+  {id:'fantasia',hex:'#e07a2f',name:'fantasia',pattern:true},
+];
+const COLOR = Object.fromEntries(COLORS.map(c=>[c.id,c]));
+const SEASONS = [{id:'primavera',label:'Primavera'},{id:'estate',label:'Estate'},{id:'autunno',label:'Autunno'},{id:'inverno',label:'Inverno'}];
+const STYLES = [{id:'casual',label:'Tempo libero'},{id:'lavoro',label:'Lavoro / Studio'},{id:'elegante',label:'Cerimonia'},{id:'serata',label:'Serata'},{id:'sportivo',label:'Sport'}];
+const AESTS = [
+  {id:'casual',label:'Casual'},{id:'street',label:'Streetwear'},{id:'baggy',label:'Baggy / Oversize'},
+  {id:'elegante',label:'Elegante'},{id:'chic',label:'Chic'},{id:'minimal',label:'Minimal'},
+  {id:'athleisure',label:'Sportivo / Athleisure'},{id:'oldmoney',label:'Old money'},{id:'boho',label:'Boho'},
+  {id:'romantico',label:'Romantico'},{id:'vintage',label:'Vintage'},{id:'rock',label:'Rock'},
+  {id:'y2k',label:'Y2K'},{id:'coquette',label:'Coquette'},
+];
+const AEST = Object.fromEntries(AESTS.map(a=>[a.id,a.label]));
+const FITS = [{id:'larga',label:'Larga / oversize'},{id:'regolare',label:'Regolare'},{id:'aderente',label:'Aderente'}];
+const FIT_CATS = ['top','bottom','outer','dress'];
+/* Tipi di capo riconoscibili: id, nome, categoria, descrizione per l'IA, vestibilità, stili tipici, stagioni, occasioni */
+const KINDS = [
+ ['tshirt','T-shirt','top','a t-shirt','regolare',['casual','street','minimal'],['primavera','estate','autunno'],['casual']],
+ ['polo','Polo','top','a polo shirt','regolare',['casual','oldmoney'],['primavera','estate'],['casual','lavoro']],
+ ['camicia','Camicia','top','a button-up dress shirt','regolare',['elegante','chic','oldmoney','minimal'],[],['lavoro','elegante']],
+ ['blusa','Blusa','top','a blouse','regolare',['chic','romantico','elegante'],[],['lavoro','serata']],
+ ['canotta','Canotta','top','a tank top','aderente',['casual','athleisure','y2k'],['estate'],['casual','sportivo']],
+ ['crop','Top corto','top','a crop top','aderente',['y2k','street','casual'],['primavera','estate'],['casual','serata']],
+ ['body','Body','top','a bodysuit','aderente',['chic','y2k'],[],['serata']],
+ ['felpa','Felpa','top','a crewneck sweatshirt','larga',['casual','street','baggy','athleisure'],['primavera','autunno','inverno'],['casual','sportivo']],
+ ['hoodie','Felpa con cappuccio','top','a hoodie','larga',['casual','street','baggy','athleisure'],['primavera','autunno','inverno'],['casual','sportivo']],
+ ['maglione','Maglione','top','a knitted sweater','regolare',['casual','oldmoney','minimal','boho'],['autunno','inverno'],['casual','lavoro']],
+ ['cardigan','Cardigan','top','a cardigan','regolare',['oldmoney','romantico','coquette','vintage'],['primavera','autunno','inverno'],['casual','lavoro']],
+ ['dolcevita','Dolcevita','top','a turtleneck sweater','aderente',['minimal','chic','oldmoney'],['autunno','inverno'],['lavoro','casual']],
+ ['top_sport','Top sportivo','top','a sports bra athletic top','aderente',['athleisure'],[],['sportivo']],
+ ['jeans','Jeans','bottom','a pair of jeans','regolare',['casual','street','baggy','vintage'],[],['casual']],
+ ['pantaloni','Pantaloni eleganti','bottom','tailored dress trousers','regolare',['elegante','chic','oldmoney','minimal'],[],['lavoro','elegante']],
+ ['cargo','Cargo','bottom','cargo pants','larga',['street','baggy','y2k'],[],['casual']],
+ ['jogger','Tuta / jogger','bottom','sweatpants joggers','larga',['athleisure','casual','street','baggy'],[],['sportivo','casual']],
+ ['leggings','Leggings','bottom','leggings','aderente',['athleisure'],[],['sportivo','casual']],
+ ['shorts','Shorts','bottom','shorts','regolare',['casual'],['primavera','estate'],['casual']],
+ ['minigonna','Minigonna','bottom','a mini skirt','aderente',['y2k','chic','coquette','casual'],['primavera','estate'],['casual','serata']],
+ ['gonna_lunga','Gonna lunga','bottom','a long midi skirt','regolare',['boho','romantico','chic','oldmoney'],[],['casual','lavoro','serata']],
+ ['palazzo','Pantaloni ampi','bottom','wide-leg palazzo pants','larga',['chic','boho','minimal'],[],['casual','lavoro']],
+ ['abito_corto','Abito corto','dress','a short dress','regolare',['y2k','coquette','chic','romantico'],['primavera','estate'],['serata','casual']],
+ ['abito_lungo','Abito lungo','dress','a long maxi dress','regolare',['boho','romantico','elegante'],['primavera','estate'],['elegante','serata']],
+ ['abito_cerimonia','Abito da cerimonia','dress','an elegant evening gown','aderente',['elegante'],[],['elegante','serata']],
+ ['tuta_intera','Tuta intera','dress','a jumpsuit','regolare',['chic','casual'],[],['casual','serata']],
+ ['giacca_jeans','Giacca di jeans','outer','a denim jacket','regolare',['casual','street','vintage'],['primavera','autunno'],['casual']],
+ ['bomber','Bomber','outer','a bomber jacket','larga',['street','casual'],['primavera','autunno'],['casual']],
+ ['pelle','Giacca di pelle','outer','a leather jacket','regolare',['rock','street','chic'],['primavera','autunno'],['casual','serata']],
+ ['piumino','Piumino','outer','a puffer jacket','larga',['casual','street','athleisure'],['inverno'],['casual']],
+ ['cappotto','Cappotto','outer','a long wool coat','regolare',['elegante','oldmoney','chic','minimal'],['autunno','inverno'],['lavoro','elegante','casual']],
+ ['trench','Trench','outer','a trench coat','regolare',['oldmoney','chic','minimal'],['primavera','autunno'],['lavoro','casual']],
+ ['blazer','Blazer','outer','a blazer','regolare',['elegante','chic','oldmoney','minimal'],[],['lavoro','elegante']],
+ ['giacca_vento','Giacca a vento','outer','a windbreaker track jacket','regolare',['athleisure','street'],['primavera','autunno'],['sportivo','casual']],
+ ['gilet','Gilet','outer','a sleeveless vest','regolare',['oldmoney','casual','boho'],['primavera','autunno','inverno'],['casual']],
+ ['sneakers','Sneakers','shoes','sneakers','regolare',['casual','street','athleisure','baggy'],[],['casual','sportivo']],
+ ['scarpe_corsa','Scarpe sportive','shoes','running shoes','regolare',['athleisure'],[],['sportivo']],
+ ['stivaletti','Stivaletti','shoes','ankle boots','regolare',['chic','rock','boho'],['autunno','inverno'],['casual','serata']],
+ ['stivali_alti','Stivali alti','shoes','knee-high boots','regolare',['chic','rock','boho'],['autunno','inverno'],['casual','serata']],
+ ['tacchi','Décolleté','shoes','high heel pumps','regolare',['elegante','chic'],[],['elegante','serata']],
+ ['sandali','Sandali','shoes','sandals','regolare',['casual','boho'],['primavera','estate'],['casual']],
+ ['ballerine','Ballerine','shoes','ballet flats','regolare',['chic','coquette','oldmoney'],[],['casual','lavoro']],
+ ['mocassini','Mocassini','shoes','loafers','regolare',['oldmoney','elegante','chic'],[],['lavoro','casual']],
+ ['stringate','Scarpe stringate','shoes','oxford dress shoes','regolare',['elegante'],[],['lavoro','elegante']],
+ ['ciabatte','Ciabatte','shoes','slides sandals','regolare',['casual','athleisure'],['estate'],['casual']],
+ ['borsa','Borsa','acc','a handbag','regolare',['chic'],[],[]],
+ ['zaino','Zaino','acc','a backpack','regolare',['casual','street'],[],['casual']],
+ ['cappello','Cappello','acc','a baseball cap hat','regolare',['casual','street'],['primavera','estate','autunno'],['casual']],
+ ['berretto','Berretto','acc','a knit beanie','regolare',['casual','street'],['autunno','inverno'],['casual']],
+ ['sciarpa','Sciarpa','acc','a scarf','regolare',['oldmoney','chic'],['autunno','inverno'],[]],
+ ['cintura','Cintura','acc','a belt','regolare',['chic'],[],[]],
+ ['occhiali','Occhiali','acc','sunglasses','regolare',['chic'],['primavera','estate'],[]],
+ ['gioiello','Gioiello','acc','a jewelry necklace','regolare',['chic','coquette'],[],[]],
+].map(([id,it,cat,en,fit,aest,seas,occ])=>({id,it,cat,en,fit,aest,seas,occ}));
+const KIND = Object.fromEntries(KINDS.map(k=>[k.id,k]));
+const STYLE_PROMPTS = {casual:'casual everyday clothing',street:'streetwear fashion',baggy:'baggy oversized clothing',elegante:'elegant formal clothing',chic:'chic sophisticated clothing',minimal:'minimalist clothing',athleisure:'athleisure sportswear',oldmoney:'old money preppy classic clothing',boho:'bohemian boho clothing',romantico:'romantic feminine clothing',vintage:'vintage retro clothing',rock:'rock punk edgy clothing',y2k:'y2k early 2000s fashion',coquette:'coquette style with bows and lace'};
+const kindLabel = i => (i.kind && KIND[i.kind]) ? KIND[i.kind].it : (CAT[i.cat]?.label||'');
+/* Tendenze autunno-inverno 2026/27 (da aggiornare a ogni stagione) */
+const TREND = {
+  label:'A/I 2026-27', months:[8,9,10,11,0,1],
+  colors:['bordeaux','melanzana','gialloburro','rosa','verdebottiglia','ocra','viola','rosso'],
+  pairs:[['bordeaux','cammello'],['melanzana','gialloburro'],['melanzana','rosa'],['gialloburro','rosa'],['viola','verdebottiglia'],['ocra','bordeaux']],
+};
+const CONDS = [{id:'sole',icon:'☀️',label:'Sole'},{id:'nuvole',icon:'⛅',label:'Nuvoloso'},{id:'pioggia',icon:'🌧️',label:'Pioggia'},{id:'neve',icon:'❄️',label:'Neve'}];
+const LABEL = Object.fromEntries([...SEASONS,...STYLES].map(x=>[x.id,x.label]));
+const MONTHS = ['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
+const MONTH_TEMP = [6,8,12,15,20,25,28,28,23,17,11,7];
+
+/* ================= helper ================= */
+function h(tag, attrs, ...kids){
+  const el = document.createElement(tag);
+  for (const [k,v] of Object.entries(attrs||{})){
+    if (v==null || v===false) continue;
+    if (k==='class') el.className = v;
+    else if (k==='style') el.style.cssText = v;
+    else if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
+    else if (['value','checked','disabled','src','type','title','placeholder','accept','maxLength','min','max','step'].includes(k)) el[k] = v;
+    else el.setAttribute(k, v===true ? '' : v);
+  }
+  for (const c of kids.flat(Infinity)){
+    if (c==null || c===false) continue;
+    el.append(c.nodeType ? c : String(c));
+  }
+  return el;
+}
+function toast(msg){
+  const root = document.getElementById('toastRoot');
+  root.replaceChildren(h('div',{class:'toast'},msg));
+  clearTimeout(toast.t); toast.t = setTimeout(()=>root.replaceChildren(), 2400);
+}
+const uid8 = () => Math.random().toString(36).slice(2,10)+Date.now().toString(36).slice(-4);
+const cap = s => s ? s.charAt(0).toUpperCase()+s.slice(1) : '';
+const pad = n => String(n).padStart(2,'0');
+const ymd = d => d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const todayKey = () => ymd(new Date());
+function lsGet(k,def){ try{ const v=localStorage.getItem(k); return v?JSON.parse(v):def; }catch(e){ return def; } }
+function lsSet(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); return true; }catch(e){ return false; } }
+function armedButton(label, confirmLabel, onConfirm, cls='btn danger'){
+  const b = h('button',{type:'button',class:cls,onclick:async()=>{
+    if(!b.classList.contains('armed')){ b.classList.add('armed'); b.textContent=confirmLabel; setTimeout(()=>{ if(b.isConnected){ b.classList.remove('armed'); b.textContent=label; } },3500); return; }
+    b.disabled=true; await onConfirm(); if(b.isConnected) b.disabled=false;
+  }},label);
+  return b;
+}
+
+/* ================= stato ================= */
+const now = new Date();
+const S = {
+  tab:'armadio', filter:'all', lookSeg:'pref', ready:false,
+  items:[], outfits:[], looks:[], worn:[], feedback:[],
+  cal:{y:now.getFullYear(), m:now.getMonth()},
+  weather: {temp:MONTH_TEMP[now.getMonth()], cond:'nuvole', status:'idle', manual:false, showManual:false},
+  gen:{style:'', aest:'', votes:{}, ranked:null, anchorId:null, results:null, relaxed:null, error:null},
+};
+
+/* ================= archivio (IndexedDB sul telefono) ================= */
+const COLS = ['items','outfits','looks','worn','feedback'];
+const idb = {
+  db:null,
+  open(){
+    return new Promise((res,rej)=>{
+      const r = indexedDB.open('armadio', 2);
+      r.onupgradeneeded = ()=>{ const d=r.result;
+        COLS.forEach(c=>{ if(!d.objectStoreNames.contains(c)) d.createObjectStore(c,{keyPath:'id'}); });
+        if(!d.objectStoreNames.contains('photos')) d.createObjectStore('photos'); };
+      r.onsuccess = ()=>{ this.db=r.result; res(); };
+      r.onerror = ()=>rej(r.error);
+    });
+  },
+  run(store, mode, fn){
+    return new Promise((res,rej)=>{
+      const t = this.db.transaction(store, mode); const s = t.objectStore(store);
+      const r = fn(s);
+      t.oncomplete = ()=>res(r && 'result' in r ? r.result : undefined);
+      t.onerror = ()=>rej(t.error); t.onabort = ()=>rej(t.error);
+    });
+  },
+  entries(store){
+    return new Promise((res,rej)=>{
+      const out=[]; const t=this.db.transaction(store,'readonly');
+      const c=t.objectStore(store).openCursor();
+      c.onsuccess=()=>{ const cur=c.result; if(cur){ out.push([cur.key,cur.value]); cur.continue(); } };
+      t.oncomplete=()=>res(out); t.onerror=()=>rej(t.error);
+    });
+  },
+};
+const photoURLs = new Map();
+const sortCol = c => S[c].sort((x,y)=>(y.createdAt||0)-(x.createdAt||0));
+const store = {
+  async init(){
+    try{
+      await idb.open();
+      for (const c of COLS){ S[c] = (await idb.run(c,'readonly',s=>s.getAll())) || []; sortCol(c); }
+      for (const [k,blob] of await idb.entries('photos')) photoURLs.set(k, URL.createObjectURL(blob));
+      if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(()=>{});
+    }catch(e){ S.dbError=true; }
+    S.ready=true; render();
+    greetSpecial();
+    loadWeather(false);
+  },
+  async put(col, obj){
+    try{ await idb.run(col,'readwrite',s=>s.put(obj)); }
+    catch(e){ toast(e && e.name==='QuotaExceededError' ? 'Memoria piena: elimina qualche foto' : 'Salvataggio non riuscito'); return false; }
+    const i = S[col].findIndex(x=>x.id===obj.id);
+    if (i>=0) S[col][i]=obj; else { S[col].unshift(obj); sortCol(col); }
+    render(); return true;
+  },
+  async remove(col, obj){
+    try{ await idb.run(col,'readwrite',s=>s.delete(obj.id)); }
+    catch(e){ toast('Eliminazione non riuscita'); return false; }
+    if (obj.photoKey) await this.deletePhoto(obj.photoKey);
+    S[col] = S[col].filter(x=>x.id!==obj.id); render(); return true;
+  },
+  async putPhoto(blob){
+    const key = 'p'+uid8();
+    await idb.run('photos','readwrite',s=>s.put(blob,key));
+    photoURLs.set(key, URL.createObjectURL(blob));
+    return key;
+  },
+  async deletePhoto(key){
+    try{ await idb.run('photos','readwrite',s=>s.delete(key)); }catch(e){}
+    const u = photoURLs.get(key); if (u){ URL.revokeObjectURL(u); photoURLs.delete(key); }
+  },
+};
+
+/* ================= foto ================= */
+function loadImage(file){
+  return new Promise((res,rej)=>{
+    const url = URL.createObjectURL(file); const img = new Image();
+    img.onload = ()=>{ res(img); setTimeout(()=>URL.revokeObjectURL(url),1000); };
+    img.onerror = rej; img.src = url;
+  });
+}
+function drawCanvas(img, maxSide, square){
+  const W = img.naturalWidth, H = img.naturalHeight;
+  let sx=0, sy=0, sw=W, sh=H;
+  if (square){ const s=Math.min(W,H); sx=(W-s)/2; sy=(H-s)/2; sw=sh=s; }
+  const k = Math.min(1, maxSide/Math.max(sw,sh));
+  const c = document.createElement('canvas'); c.width=Math.round(sw*k); c.height=Math.round(sh*k);
+  const ctx = c.getContext('2d'); ctx.fillStyle='#fff'; ctx.fillRect(0,0,c.width,c.height);
+  ctx.drawImage(img, sx, sy, sw, sh, 0, 0, c.width, c.height);
+  return c;
+}
+async function processPhoto(file, square){
+  const img = await loadImage(file);
+  const blob = await new Promise(r=>drawCanvas(img, square?800:1280, square).toBlob(r,'image/jpeg',0.85));
+  if (!blob) throw new Error('canvas');
+  return {blob, preview:URL.createObjectURL(blob)};
+}
+function photoSrc(o){ return o && o.photoKey ? (photoURLs.get(o.photoKey)||null) : null; }
+function tileFor(item, extraClass=''){
+  const src = photoSrc(item);
+  const col = COLOR[item.color] || COLOR.grigio;
+  const t = h('div',{class:'tile '+extraClass+(src?'':(col.pattern?' pattern':'')), style: src?'':'background:'+col.hex});
+  if (src) t.append(h('img',{src, alt:item.name||'', loading:'lazy', class:item.cutout?'cut':null}));
+  else t.append(h('span',{style:'filter:drop-shadow(0 1px 2px rgba(0,0,0,.25))'}, (CAT[item.cat]||CATS[0]).icon));
+  return t;
+}
+const itemName = i => i.name || ((i.kind&&KIND[i.kind] ? KIND[i.kind].it : (CAT[i.cat]?.label||'Capo'))+' '+(COLOR[i.color]?.name||''));
+
+/* ================= riconoscimento del capo (modello sul telefono, nessun dato esce) ================= */
+const AI = {T:null, proc:null, vm:null, text:null, loading:null, ver:'v1', lib:'https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1', model:'Marqo/marqo-fashionCLIP'};
+const aiTexts = () => KINDS.map(k=>'a photo of '+k.en).concat(AESTS.map(a=>'a photo of '+STYLE_PROMPTS[a.id]));
+function aiDot(a,b){ let s=0; for (let i=0;i<a.length;i++) s+=a[i]*b[i]; return s; }
+function aiSoftmax(v){ const m=Math.max(...v), e=v.map(x=>Math.exp(x-m)), t=e.reduce((a,b)=>a+b,0); return e.map(x=>x/t); }
+async function aiLoad(onProgress){
+  if (AI.vm && AI.text) return;
+  if (AI.loading) return AI.loading;
+  AI.loading = (async()=>{
+    const files = new Map();
+    const cb = e=>{ if (e && e.status==='progress' && e.total){ files.set(e.file,{l:e.loaded,t:e.total}); let L=0,Tt=0; files.forEach(v=>{L+=v.l;Tt+=v.t;}); onProgress && onProgress(Math.round(L/1048576)+' di '+Math.round(Tt/1048576)+' MB'); } };
+    const T = await import(AI.lib); AI.T = T; T.env.allowLocalModels = false;
+    const key = 'armadio-ai-text-'+AI.ver, texts = aiTexts();
+    let cached = lsGet(key,null);
+    if (!(cached && cached.n===texts.length && cached.e && cached.e.length===texts.length)) cached = null;
+    if (!cached){                                           // solo la prima volta: calcolo e salvo le "etichette"
+      const tok = await T.AutoTokenizer.from_pretrained(AI.model);
+      const tm = await T.CLIPTextModelWithProjection.from_pretrained(AI.model,{dtype:'int8', progress_callback:cb});
+      const out=[];
+      for (let i=0;i<texts.length;i+=12){
+        const inp = tok(texts.slice(i,i+12),{padding:'max_length',truncation:true});
+        const {text_embeds} = await tm(inp); out.push(...text_embeds.normalize().tolist());
+      }
+      try{ await tm.dispose(); }catch(e){}
+      cached = {n:texts.length, e:out.map(r=>r.map(x=>Math.round(x*1e5)/1e5))}; lsSet(key,cached);
+    }
+    AI.text = cached.e;
+    AI.proc = await T.AutoProcessor.from_pretrained(AI.model);
+    AI.vm = await T.CLIPVisionModelWithProjection.from_pretrained(AI.model,{dtype:'int8', progress_callback:cb});
+    lsSet('armadio-ai-ready',true);
+  })().catch(e=>{ AI.loading=null; throw e; });
+  return AI.loading;
+}
+async function aiClassify(canvas){
+  const blob = await canvasBlob(canvas,'image/jpeg',0.92), url = URL.createObjectURL(blob);
+  try{
+    const image = await AI.T.RawImage.read(url);
+    const inputs = await AI.proc(image);
+    const {image_embeds} = await AI.vm(inputs);
+    const v = image_embeds.normalize().tolist()[0];
+    const sc = AI.text.map(t=>100*aiDot(v,t)), nk = KINDS.length;
+    const pk = aiSoftmax(sc.slice(0,nk)), ps = aiSoftmax(sc.slice(nk));
+    const kinds = KINDS.map((k,i)=>({id:k.id,p:pk[i]})).sort((a,b)=>b.p-a.p);
+    const styleP = Object.fromEntries(AESTS.map((a,i)=>[a.id,ps[i]]));
+    return {kinds, styleP};
+  } finally { URL.revokeObjectURL(url); }
+}
+function pickStyles(k, styleP){
+  const sc = AESTS.map(a=>({id:a.id, v:(styleP[a.id]||0)+(k.aest.includes(a.id)?0.35:0)})).sort((a,b)=>b.v-a.v);
+  const out = sc.filter((x,i)=>i===0||x.v>=0.3).slice(0,2).map(x=>x.id);
+  return out;
+}
+function whiteCanvasFromURL(url, size=448){
+  return new Promise((res,rej)=>{ const im=new Image(); im.onload=()=>{ const c=document.createElement('canvas'); c.width=c.height=size; const x=c.getContext('2d'); x.fillStyle='#fff'; x.fillRect(0,0,size,size);
+    const k=Math.min(size/im.naturalWidth,size/im.naturalHeight); x.imageSmoothingQuality='high'; x.drawImage(im,(size-im.naturalWidth*k)/2,(size-im.naturalHeight*k)/2,im.naturalWidth*k,im.naturalHeight*k); res(c); }; im.onerror=rej; im.src=url; });
+}
+
+/* ================= personaggio ================= */
+let lastCompliment = -1;
+function showMascot(kind, opts={}){
+  let text = opts.text;
+  if (!text){
+    const list = kind==='item' ? ITEM_COMPLIMENTS : LOOK_COMPLIMENTS;
+    let i; do { i = Math.floor(Math.random()*list.length); } while (list.length>1 && i===lastCompliment);
+    lastCompliment = i;
+    const nick = NICK[Math.floor(Math.random()*NICK.length)];
+    text = list[i].replace('{n}', nick);
+    text = text.charAt(0).toUpperCase()+text.slice(1);
+  }
+  const root = document.getElementById('mascotRoot');
+  const who = h('div',{class:'who'}); who.innerHTML = MASCOT_SVG;
+  const emo = opts.emojis || ['❤️','💖'];
+  const n = opts.emojis ? 10 : 5;
+  const hearts = h('div',{class:'hearts'}, [...Array(n)].map((_,k)=>h('span',{style:`left:${k*13-n*6}px;animation-delay:${.4+k*.22}s;--dx:${(k-n/2)*12}px`}, emo[k%emo.length])));
+  const el = h('div',{id:'mascot'}, who, h('div',{class:'bubble'}, text, opts.sub ? h('div',{style:'font-size:13px;font-weight:600;margin-top:5px;color:var(--accent)'}, opts.sub) : null), hearts);
+  root.replaceChildren(el);
+  clearTimeout(showMascot.t);
+  function hide(){ el.classList.add('out'); setTimeout(()=>{ if(el.isConnected) el.remove(); },380); }
+  showMascot.t = setTimeout(hide, opts.duration||6500);
+}
+/* Date speciali: messaggi scritti da lui */
+const SPECIAL_DAYS = [
+  {md:'07-17', kind:'compleanno', title:'🎂 Oggi è il tuo compleanno!',
+   text:'Tanti auguri patata, sei stupenda come sempre 🫶', sub:y=>'🎂 '+(y-2001)+' anni!', emojis:['🎉','🎂','🎈','❤️']},
+  {md:'03-08', kind:'anniversario', title:'💘 Oggi è il vostro anniversario!',
+   text:'Buon anniversario amore mio! Ti amo tantissimoo! P.s. Sei fantastica 🫶❤️', emojis:['❤️','💘','🥂','💖']},
+];
+function specialToday(){
+  const hash = location.hash.replace('#','');
+  const forced = SPECIAL_DAYS.find(sd=>hash==='prova-'+sd.kind);
+  if (forced) return forced;
+  const d = new Date(), md = pad(d.getMonth()+1)+'-'+pad(d.getDate());
+  return SPECIAL_DAYS.find(sd=>sd.md===md) || null;
+}
+function greetSpecial(){
+  const sd = specialToday(); if (!sd) return;
+  const forced = location.hash.startsWith('#prova-');
+  const key = 'armadio-festa-'+todayKey();
+  if (!forced && lsGet(key,false)) return;
+  lsSet(key,true);
+  setTimeout(()=>showMascot('special',{text:sd.text, sub: sd.sub ? sd.sub(new Date().getFullYear()) : null, emojis:sd.emojis, duration:12000}), 700);
+}
+
+/* ================= colore dalla foto e sfondo ================= */
+function hexToRgb(hx){ const n=parseInt(hx.slice(1),16); return [n>>16&255, n>>8&255, n&255]; }
+function rgb2lab(r,g,b){
+  const f=c=>{ c/=255; return c<=0.04045? c/12.92 : Math.pow((c+0.055)/1.055,2.4); };
+  const R=f(r),G=f(g),B=f(b);
+  let X=(R*0.4124+G*0.3576+B*0.1805)/0.95047, Y=(R*0.2126+G*0.7152+B*0.0722), Z=(R*0.0193+G*0.1192+B*0.9505)/1.08883;
+  const t=v=> v>0.008856 ? Math.cbrt(v) : 7.787*v+16/116;
+  X=t(X); Y=t(Y); Z=t(Z);
+  return [116*Y-16, 500*(X-Y), 200*(Y-Z)];
+}
+const PALETTE_LAB = COLORS.filter(c=>!c.pattern).map(c=>({id:c.id, lab:rgb2lab(...hexToRgb(c.hex))}));
+function nearestColor(r,g,b){
+  const L = rgb2lab(r,g,b); let best=null, bd=1e12;
+  for (const p of PALETTE_LAB){ const dL=(L[0]-p.lab[0])*.6, da=L[1]-p.lab[1], db=L[2]-p.lab[2]; const dd=dL*dL+da*da+db*db; if (dd<bd){ bd=dd; best=p.id; } }
+  return best;
+}
+function ycc(r,g,b){ return {Y:0.299*r+0.587*g+0.114*b, Cb:-0.169*r-0.331*g+0.5*b, Cr:0.5*r-0.419*g-0.081*b}; }
+function cdist(r,g,b,ref){ const q=ycc(r,g,b); return Math.sqrt(((q.Y-ref.Y)*.45)**2 + (q.Cb-ref.Cb)**2 + (q.Cr-ref.Cr)**2); }
+function borderStats(d, W, H){
+  const Ys=[],Cbs=[],Crs=[], px=[];
+  const take=(x,y)=>{ const i=(y*W+x)*4; const q=ycc(d[i],d[i+1],d[i+2]); Ys.push(q.Y); Cbs.push(q.Cb); Crs.push(q.Cr); px.push(i); };
+  for (let x=0;x<W;x+=2){ take(x,0); take(x,H-1); take(x,1); take(x,H-2); }
+  for (let y=0;y<H;y+=2){ take(0,y); take(W-1,y); take(1,y); take(W-2,y); }
+  const med=a=>{ const b=[...a].sort((m,n)=>m-n); return b[b.length>>1]; };
+  const ref={Y:med(Ys), Cb:med(Cbs), Cr:med(Crs)};
+  const dists = px.map(i=>cdist(d[i],d[i+1],d[i+2],ref)).sort((m,n)=>m-n);
+  return {ref, spread: dists[Math.floor(dists.length*.8)]};
+}
+function detectColor(canvas, useAlpha){
+  const N=72; const c=document.createElement('canvas'); c.width=c.height=N;
+  const x=c.getContext('2d'); x.drawImage(canvas,0,0,N,N);
+  const d=x.getImageData(0,0,N,N).data;
+  const ref = useAlpha ? null : borderStats(d,N,N).ref;
+  const counts={}; let tot=0; const m=Math.round(N*.18);
+  for (let y=0;y<N;y++) for (let xx=0;xx<N;xx++){
+    const i=(y*N+xx)*4;
+    if (useAlpha){ if (d[i+3]<170) continue; }
+    else { if (xx<m||xx>=N-m||y<m||y>=N-m) continue; if (cdist(d[i],d[i+1],d[i+2],ref)<24) continue; }
+    const id = nearestColor(d[i],d[i+1],d[i+2]); counts[id]=(counts[id]||0)+1; tot++;
+  }
+  const central=(N-2*m)*(N-2*m);
+  if (!useAlpha && tot<central*0.12){                   // capo quasi dello stesso colore dello sfondo: uso il centro della foto
+    const cc={}; for (let y=Math.round(N*.3);y<Math.round(N*.7);y++) for (let xx=Math.round(N*.3);xx<Math.round(N*.7);xx++){ const i=(y*N+xx)*4; const id=nearestColor(d[i],d[i+1],d[i+2]); cc[id]=(cc[id]||0)+1; }
+    const top=Object.entries(cc).sort((a,b)=>b[1]-a[1])[0]; return top?top[0]:null;
+  }
+  if (tot<25) return null;
+  const sorted = Object.entries(counts).sort((a,b)=>b[1]-a[1]);
+  const strong = sorted.filter(([,n])=>n/tot>0.15).map(([id])=>COLOR[id]);
+  const acc = strong.filter(c=>!c.neutral);
+  if (acc.length>=2 && hueDiff(acc[0].hue, acc[1].hue)>60) return 'fantasia';
+  return sorted[0][0];
+}
+/* ---- ritaglio automatico dello sfondo (v2): prova più soglie e tiene solo un risultato credibile ---- */
+const SRGB_LIN = (()=>{ const t=new Float32Array(256); for(let i=0;i<256;i++){ const c=i/255; t[i]= c<=0.04045? c/12.92 : Math.pow((c+0.055)/1.055,2.4); } return t; })();
+function labPlanes(d, n){
+  const L=new Float32Array(n), A=new Float32Array(n), B=new Float32Array(n);
+  const f=v=> v>0.008856 ? Math.cbrt(v) : 7.787*v+16/116;
+  for (let p=0;p<n;p++){
+    const r=SRGB_LIN[d[p*4]], g=SRGB_LIN[d[p*4+1]], b=SRGB_LIN[d[p*4+2]];
+    const X=f((r*0.4124+g*0.3576+b*0.1805)/0.95047), Y=f(r*0.2126+g*0.7152+b*0.0722), Z=f((r*0.0193+g*0.1192+b*0.9505)/1.08883);
+    L[p]=(116*Y-16)*0.75; A[p]=500*(X-Y); B[p]=200*(Y-Z);        // la luminosità pesa meno (le ombre)
+  }
+  return [L,A,B];
+}
+function blur3(src,W,H){
+  const t=new Float32Array(W*H), o=new Float32Array(W*H);
+  for (let y=0;y<H;y++) for (let x=0;x<W;x++){ const r=y*W; t[r+x]=(src[r+(x>0?x-1:0)]+src[r+x]+src[r+(x<W-1?x+1:x)])/3; }
+  for (let y=0;y<H;y++) for (let x=0;x<W;x++){ o[y*W+x]=(t[(y>0?y-1:0)*W+x]+t[y*W+x]+t[(y<H-1?y+1:y)*W+x])/3; }
+  return o;
+}
+function fitPlane(xs,ys,vs,w){          // minimi quadrati: v ≈ a + b·x + c·y
+  let s0=0,sx=0,sy=0,sxx=0,sxy=0,syy=0,sv=0,sxv=0,syv=0;
+  for (let k=0;k<xs.length;k++){ if(!w[k]) continue; const x=xs[k],y=ys[k],v=vs[k]; s0++; sx+=x; sy+=y; sxx+=x*x; sxy+=x*y; syy+=y*y; sv+=v; sxv+=x*v; syv+=y*v; }
+  const M=[[s0,sx,sy,sv],[sx,sxx,sxy,sxv],[sy,sxy,syy,syv]];
+  for (let c=0;c<3;c++){ let m=c; for(let r=c+1;r<3;r++) if(Math.abs(M[r][c])>Math.abs(M[m][c])) m=r; [M[c],M[m]]=[M[m],M[c]];
+    if (Math.abs(M[c][c])<1e-9) return [sv/Math.max(1,s0),0,0];
+    for (let r=0;r<3;r++){ if(r===c) continue; const k=M[r][c]/M[c][c]; for(let q=c;q<4;q++) M[r][q]-=k*M[c][q]; } }
+  return [M[0][3]/M[0][0], M[1][3]/M[1][1], M[2][3]/M[2][2]];
+}
+function floodBG(res,W,H,T){
+  const bg=new Uint8Array(W*H), q=new Int32Array(W*H); let qh=0, qt=0;
+  const push=p=>{ if(!bg[p] && res[p]<T){ bg[p]=1; q[qt++]=p; } };
+  for (let x=0;x<W;x++){ push(x); push((H-1)*W+x); } for (let y=0;y<H;y++){ push(y*W); push(y*W+W-1); }
+  while (qh<qt){ const p=q[qh++], x=p%W; if(x>0)push(p-1); if(x<W-1)push(p+1); if(p>=W)push(p-W); if(p<W*(H-1))push(p+W); }
+  return bg;
+}
+function morph(m,W,H,grow){             // 1 = dilata, 0 = erodi (croce 3×3)
+  const o=new Uint8Array(W*H);
+  for (let y=0;y<H;y++) for (let x=0;x<W;x++){
+    const p=y*W+x, a=x>0?m[p-1]:(grow?0:1), b=x<W-1?m[p+1]:(grow?0:1), c=y>0?m[p-W]:(grow?0:1), d=y<H-1?m[p+W]:(grow?0:1);
+    o[p]= grow ? (m[p]||a||b||c||d ? 1:0) : (m[p]&&a&&b&&c&&d ? 1:0);
+  }
+  return o;
+}
+function components(m,W,H){
+  const lab=new Int32Array(W*H), sizes=[0], q=new Int32Array(W*H); let n=0;
+  for (let s0=0;s0<W*H;s0++){
+    if(!m[s0]||lab[s0]) continue; n++; let qh=0,qt=0,cnt=0; lab[s0]=n; q[qt++]=s0;
+    while(qh<qt){ const p=q[qh++], x=p%W; cnt++;
+      if(x>0&&m[p-1]&&!lab[p-1]){lab[p-1]=n;q[qt++]=p-1;} if(x<W-1&&m[p+1]&&!lab[p+1]){lab[p+1]=n;q[qt++]=p+1;}
+      if(p>=W&&m[p-W]&&!lab[p-W]){lab[p-W]=n;q[qt++]=p-W;} if(p<W*(H-1)&&m[p+W]&&!lab[p+W]){lab[p+W]=n;q[qt++]=p+W;} }
+    sizes.push(cnt);
+  }
+  return {lab,sizes,n};
+}
+function hullArea(pts){
+  if (pts.length<3) return 0;
+  pts.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);
+  const cr=(o,a,b)=>(a[0]-o[0])*(b[1]-o[1])-(a[1]-o[1])*(b[0]-o[0]);
+  const lo=[],up=[];
+  for (const p of pts){ while(lo.length>=2&&cr(lo[lo.length-2],lo[lo.length-1],p)<=0) lo.pop(); lo.push(p); }
+  for (let k=pts.length-1;k>=0;k--){ const p=pts[k]; while(up.length>=2&&cr(up[up.length-2],up[up.length-1],p)<=0) up.pop(); up.push(p); }
+  const h=lo.slice(0,-1).concat(up.slice(0,-1)); let a=0;
+  for (let k=0;k<h.length;k++){ const p=h[k], q=h[(k+1)%h.length]; a+=p[0]*q[1]-q[0]*p[1]; }
+  return Math.abs(a)/2;
+}
+function cleanMask(fg,W,H){             // toglie i puntini, tiene i pezzi grandi, riempie i buchi
+  let m=morph(morph(fg,W,H,0),W,H,1);
+  const {lab,sizes,n}=components(m,W,H);
+  let big=0; for(let k=1;k<=n;k++) big=Math.max(big,sizes[k]);
+  const keep=new Uint8Array(n+1); let kept=0, total=0;
+  for(let k=1;k<=n;k++){ total+=sizes[k]; if(sizes[k]>=big*0.15){ keep[k]=1; kept+=sizes[k]; } }
+  const out=new Uint8Array(W*H); for(let p=0;p<W*H;p++) out[p]=keep[lab[p]]?1:0;
+  const inv=new Uint8Array(W*H); for(let p=0;p<W*H;p++) inv[p]=out[p]?0:1;
+  const reach=new Uint8Array(W*H), q=new Int32Array(W*H); let qh=0,qt=0;
+  const push=p=>{ if(!reach[p]&&inv[p]){ reach[p]=1; q[qt++]=p; } };
+  for(let x=0;x<W;x++){push(x);push((H-1)*W+x);} for(let y=0;y<H;y++){push(y*W);push(y*W+W-1);}
+  while(qh<qt){ const p=q[qh++], x=p%W; if(x>0)push(p-1); if(x<W-1)push(p+1); if(p>=W)push(p-W); if(p<W*(H-1))push(p+W); }
+  for(let p=0;p<W*H;p++) if(inv[p]&&!reach[p]) out[p]=1;
+  return {mask:out, fragment: total? 1-kept/total : 1};
+}
+function segment(src){
+  const k=Math.min(1,340/Math.max(src.width,src.height));
+  const W=Math.max(16,Math.round(src.width*k)), H=Math.max(16,Math.round(src.height*k));
+  const c=document.createElement('canvas'); c.width=W; c.height=H;
+  const x=c.getContext('2d',{willReadFrequently:true}); x.imageSmoothingQuality='high'; x.drawImage(src,0,0,W,H);
+  const d=x.getImageData(0,0,W,H).data, n=W*H;
+  let [L,A,B]=labPlanes(d,n); L=blur3(L,W,H); A=blur3(A,W,H); B=blur3(B,W,H);
+  // modello dello sfondo: un piano (tiene conto di luce e sfumature) adattato alla cornice esterna
+  const rw=Math.max(2,Math.round(Math.min(W,H)*0.03)), xs=[],ys=[],P=[[],[],[]];
+  for (let y=0;y<H;y++) for (let xx=0;xx<W;xx++){
+    if (xx>=rw&&xx<W-rw&&y>=rw&&y<H-rw) continue;
+    if ((xx+y)%2) continue; const p=y*W+xx; xs.push(xx/W); ys.push(y/H); P[0].push(L[p]); P[1].push(A[p]); P[2].push(B[p]);
+  }
+  let w=new Uint8Array(xs.length).fill(1), pl=[[0,0,0],[0,0,0],[0,0,0]];
+  for (let it=0;it<4;it++){
+    pl=[0,1,2].map(ch=>fitPlane(xs,ys,P[ch],w));
+    const r=xs.map((_,k)=>Math.hypot(...[0,1,2].map(ch=>P[ch][k]-(pl[ch][0]+pl[ch][1]*xs[k]+pl[ch][2]*ys[k]))));
+    const sorted=[...r].sort((a,b)=>a-b), med=sorted[sorted.length>>1];
+    const lim=Math.max(3,med*2.8); let cnt=0; w=w.map((_,k)=>{ const ok=r[k]<lim?1:0; cnt+=ok; return ok; });
+    if (cnt<40) break;
+  }
+  const rs=[]; for(let k=0;k<xs.length;k++) if(w[k]) rs.push(Math.hypot(...[0,1,2].map(ch=>P[ch][k]-(pl[ch][0]+pl[ch][1]*xs[k]+pl[ch][2]*ys[k]))));
+  rs.sort((a,b)=>a-b); const spread=rs[Math.floor(rs.length*0.85)]||0;
+  if (spread>26) return {fail:'busy', spread};
+  const res=new Float32Array(n);
+  for (let y=0;y<H;y++) for (let xx=0;xx<W;xx++){ const p=y*W+xx, u=xx/W, v=y/H;
+    res[p]=Math.hypot(L[p]-(pl[0][0]+pl[0][1]*u+pl[0][2]*v), A[p]-(pl[1][0]+pl[1][1]*u+pl[1][2]*v), B[p]-(pl[2][0]+pl[2][1]*u+pl[2][2]*v)); }
+  // intensità dei bordi dell'immagine
+  const gm=new Float32Array(n);
+  for (let y=1;y<H-1;y++) for (let xx=1;xx<W-1;xx++){ const p=y*W+xx; let g=0;
+    for (const ch of [L,A,B]){ const gx=(ch[p+1]-ch[p-1])/2, gy=(ch[p+W]-ch[p-W])/2; g+=gx*gx+gy*gy; } gm[p]=Math.sqrt(g); }
+  const ringG=[]; for(let y=0;y<H;y+=2) for(let xx=0;xx<W;xx+=2){ if(xx>=rw&&xx<W-rw&&y>=rw&&y<H-rw) continue; ringG.push(gm[y*W+xx]); }
+  ringG.sort((a,b)=>a-b); const gMin=Math.max(1.5, 2.4*(ringG[ringG.length>>1]||0));
+  const Ts=[4,6,8,11,15,20,27,36], cands=[];
+  for (const T of Ts){
+    const bg=floodBG(res,W,H,T), fg=new Uint8Array(n); for(let p=0;p<n;p++) fg[p]=bg[p]?0:1;
+    const {mask,fragment}=cleanMask(fg,W,H);
+    let area=0,minX=W,minY=H,maxX=-1,maxY=-1; const pts=[]; let bnd=0,sup=0, t=[0,0,0,0];
+    for (let y=0;y<H;y++) for (let xx=0;xx<W;xx++){ const p=y*W+xx; if(!mask[p]) continue; area++;
+      if(xx<minX)minX=xx; if(xx>maxX)maxX=xx; if(y<minY)minY=y; if(y>maxY)maxY=y;
+      if(xx===0)t[0]=1; if(xx===W-1)t[1]=1; if(y===0)t[2]=1; if(y===H-1)t[3]=1;
+      const edge=(xx>0&&!mask[p-1])||(xx<W-1&&!mask[p+1])||(y>0&&!mask[p-W])||(y<H-1&&!mask[p+W]);
+      if(edge){ pts.push([xx,y]); if(xx>1&&xx<W-2&&y>1&&y<H-2){ bnd++; let g=0; for(let dy=-1;dy<=1;dy++) for(let dx=-1;dx<=1;dx++) g=Math.max(g,gm[p+dy*W+dx]); if(g>=gMin) sup++; } } }
+    const ratio=area/n, hull=hullArea(pts.slice()), solidity=hull? Math.min(1,area/hull):0;
+    const touch=t[0]+t[1]+t[2]+t[3];
+    const ok = ratio>=0.07 && ratio<=0.9 && fragment<=0.15 && solidity>=0.5 && !(touch===4&&ratio>0.75);
+    cands.push({T,mask,area,ratio,fragment,solidity,support:bnd?sup/bnd:0,ok,box:[minX,minY,maxX,maxY]});
+  }
+  cands.forEach((c,i)=>{ const a=c.area||1, pa=cands[i-1]?cands[i-1].area:c.area, na=cands[i+1]?cands[i+1].area:c.area;
+    c.stab=1-Math.min(1,(Math.abs(c.area-pa)+Math.abs(na-c.area))/a); c.score=0.5*c.support+0.2*c.solidity+0.3*c.stab; });
+  const good=cands.filter(c=>c.ok&&c.support>=0.5).sort((a,b)=>b.score-a.score);
+  const dbg=cands.map(c=>({T:c.T,ratio:+c.ratio.toFixed(2),frag:+c.fragment.toFixed(2),sol:+c.solidity.toFixed(2),sup:+c.support.toFixed(2),stab:+c.stab.toFixed(2),ok:c.ok,score:+c.score.toFixed(2)}));
+  if (!good.length) return {fail:'nocand', dbg, spread, gMin};
+  return {W,H,best:good[0],dbg,spread,gMin};
+}
+function removeBackground(src){
+  const seg=segment(src); removeBackground.dbg=seg;
+  if (!seg.best) return null;
+  const {W,H,best}=seg, er=morph(best.mask,W,H,0);
+  const a=blur3(Float32Array.from(er),W,H);
+  const mc=document.createElement('canvas'); mc.width=W; mc.height=H; const mx=mc.getContext('2d'), mi=mx.createImageData(W,H);
+  for (let p=0;p<W*H;p++){ mi.data[p*4]=mi.data[p*4+1]=mi.data[p*4+2]=255; mi.data[p*4+3]=Math.round(Math.min(1,a[p]*1.15)*255); }
+  mx.putImageData(mi,0,0);
+  let [x0,y0,x1,y1]=best.box; const bw=x1-x0+1, bh=y1-y0+1, m=Math.round(Math.max(bw,bh)*0.07);
+  x0-=m; y0-=m; x1+=m; y1+=m; const side=Math.max(x1-x0+1,y1-y0+1), cx=(x0+x1)/2, cy=(y0+y1)/2;
+  const wx0=cx-side/2, wy0=cy-side/2, sk=src.width/W, S=Math.min(640,Math.round(side*sk));
+  const out=document.createElement('canvas'); out.width=out.height=S; const o=out.getContext('2d'); o.imageSmoothingQuality='high';
+  const k=S/side, ix0=Math.max(0,wx0), iy0=Math.max(0,wy0), ix1=Math.min(W,wx0+side), iy1=Math.min(H,wy0+side);
+  o.drawImage(src, ix0*sk, iy0*sk, (ix1-ix0)*sk, (iy1-iy0)*sk, (ix0-wx0)*k, (iy0-wy0)*k, (ix1-ix0)*k, (iy1-iy0)*k);
+  o.globalCompositeOperation='destination-in';
+  o.drawImage(mc, ix0, iy0, ix1-ix0, iy1-iy0, (ix0-wx0)*k, (iy0-wy0)*k, (ix1-ix0)*k, (iy1-iy0)*k);
+  removeBackground.mask={W,H,mask:best.mask};
+  return out;
+}
+/* foto già ritagliata (PNG con trasparenza, per es. "Copia soggetto" di iPhone) */
+function cutoutFromAlpha(img){
+  const k=Math.min(1,900/Math.max(img.naturalWidth,img.naturalHeight)), W=Math.round(img.naturalWidth*k), H=Math.round(img.naturalHeight*k);
+  const c=document.createElement('canvas'); c.width=W; c.height=H; const x=c.getContext('2d',{willReadFrequently:true}); x.drawImage(img,0,0,W,H);
+  const d=x.getImageData(0,0,W,H).data; let tr=0,op=0,x0=W,y0=H,x1=-1,y1=-1;
+  for (let y=0;y<H;y++) for (let xx=0;xx<W;xx++){ const a=d[(y*W+xx)*4+3]; if(a<12) tr++; else { op++; if(a>40){ if(xx<x0)x0=xx; if(xx>x1)x1=xx; if(y<y0)y0=y; if(y>y1)y1=y; } } }
+  const n=W*H; if (tr/n<0.04 || op/n<0.02 || x1<0) return null;
+  const bw=x1-x0+1, bh=y1-y0+1, m=Math.round(Math.max(bw,bh)*0.07), side=Math.max(bw,bh)+2*m, S=Math.min(640,side);
+  const out=document.createElement('canvas'); out.width=out.height=S; const o=out.getContext('2d'); o.imageSmoothingQuality='high';
+  const k2=S/side; o.drawImage(c, x0, y0, bw, bh, (side-bw)/2*k2, (side-bh)/2*k2, bw*k2, bh*k2);
+  return out;
+}
+/* foto "intera" senza ritaglio: tutto il capo, bordi riempiti col colore dello sfondo */
+function drawContain(img, maxSide){
+  const W=img.naturalWidth||img.width, H=img.naturalHeight||img.height, s=Math.max(W,H), k=Math.min(1,maxSide/s);
+  const S=Math.round(s*k), c=document.createElement('canvas'); c.width=c.height=S; const x=c.getContext('2d',{willReadFrequently:true});
+  const t=document.createElement('canvas'); t.width=t.height=8; const tx=t.getContext('2d',{willReadFrequently:true}); tx.drawImage(img,0,0,8,8);
+  const td=tx.getImageData(0,0,8,8).data; let r=0,g=0,b=0,cnt=0;
+  for (let i=0;i<8;i++) for (let j=0;j<8;j++){ if(i>0&&i<7&&j>0&&j<7) continue; const q=(j*8+i)*4; r+=td[q]; g+=td[q+1]; b+=td[q+2]; cnt++; }
+  x.fillStyle='rgb('+Math.round(r/cnt)+','+Math.round(g/cnt)+','+Math.round(b/cnt)+')'; x.fillRect(0,0,S,S);
+  x.imageSmoothingQuality='high'; x.drawImage(img,(S-W*k)/2,(S-H*k)/2,W*k,H*k);
+  return c;
+}
+function drawScaled(img, maxSide){
+  const W=img.naturalWidth||img.width, H=img.naturalHeight||img.height, k=Math.min(1,maxSide/Math.max(W,H));
+  const c=document.createElement('canvas'); c.width=Math.round(W*k); c.height=Math.round(H*k);
+  const x=c.getContext('2d'); x.imageSmoothingQuality='high'; x.drawImage(img,0,0,c.width,c.height); return c;
+}
+const canvasBlob = (c, type, q) => new Promise((res,rej)=>c.toBlob(b=>b?res(b):rej(new Error('blob')), type, q));
+function canvasFromURL(url){
+  return new Promise((res,rej)=>{ const im=new Image(); im.onload=()=>res(drawScaled(im,1000)); im.onerror=rej; im.src=url; });
+}
+
+/* ================= meteo automatico ================= */
+function settings(){ return lsGet('armadio-impostazioni', {city:null}); }
+function saveSettings(st){ lsSet('armadio-impostazioni', st); }
+function wmo(code){
+  if (code===0 || code===1) return 'sole';
+  if (code===2 || code===3 || code===45 || code===48) return 'nuvole';
+  if ((code>=71 && code<=77) || code===85 || code===86) return 'neve';
+  if ((code>=51 && code<=67) || (code>=80 && code<=82) || code>=95) return 'pioggia';
+  return 'nuvole';
+}
+function getPosition(){
+  return new Promise((res,rej)=>{
+    if (!navigator.geolocation) return rej({code:0});
+    navigator.geolocation.getCurrentPosition(p=>res({lat:p.coords.latitude, lon:p.coords.longitude}), rej, {enableHighAccuracy:false, timeout:12000, maximumAge:30*60e3});
+  });
+}
+async function placeName(lat, lon){
+  try{
+    const r = await fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${lat}&longitude=${lon}&localityLanguage=it`);
+    const j = await r.json(); return j.city || j.locality || j.principalSubdivision || null;
+  }catch(e){ return null; }
+}
+async function loadWeather(force){
+  const w = S.weather;
+  const cache = lsGet('armadio-meteo-cache', null);
+  if (!force && cache && Date.now()-cache.at < 30*60e3){ Object.assign(w, cache.data, {status:'ok', manual:false}); render(); return; }
+  w.status='loading'; w.msg=null; render();
+  try{
+    const st = settings(); let loc;
+    if (st.city) loc = {lat:st.city.lat, lon:st.city.lon, name:st.city.name};
+    else {
+      try{ loc = await getPosition(); }
+      catch(e){
+        w.status='error';
+        w.msg = e && e.code===1 ? 'Non ho il permesso di usare la posizione. Scegli la tua città nelle impostazioni.' : 'Non riesco a trovare la posizione. Scegli la tua città nelle impostazioni.';
+        render(); return;
+      }
+    }
+    const url = `https://api.open-meteo.com/v1/forecast?latitude=${loc.lat}&longitude=${loc.lon}&current=temperature_2m,apparent_temperature,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,weather_code&timezone=auto&forecast_days=1`;
+    const r = await fetch(url); if (!r.ok) throw new Error('http');
+    const j = await r.json();
+    const cur = j.current, day = j.daily;
+    const rainP = day.precipitation_probability_max ? day.precipitation_probability_max[0] : null;
+    let cond = wmo(cur.weather_code);
+    const dayCond = wmo(day.weather_code[0]);
+    if (cond!=='neve' && (dayCond==='pioggia' || (rainP!=null && rainP>=60))) cond = 'pioggia';
+    if (dayCond==='neve') cond = 'neve';
+    const data = {
+      temp: Math.round(cur.apparent_temperature ?? cur.temperature_2m),
+      real: Math.round(cur.temperature_2m),
+      min: Math.round(day.temperature_2m_min[0]), max: Math.round(day.temperature_2m_max[0]),
+      rainP, cond, place: loc.name || await placeName(loc.lat, loc.lon), updated: Date.now(), day: todayKey(),
+    };
+    lsSet('armadio-meteo-cache', {at:Date.now(), data});
+    Object.assign(w, data, {status:'ok', manual:false});
+  }catch(e){
+    w.status='error'; w.msg='Meteo non disponibile: controlla la connessione. Intanto puoi impostarlo a mano.';
+  }
+  if (S.gen.results) generate();
+  render();
+}
+function weatherSeasons(t){
+  if (t<=7) return ['inverno'];
+  if (t<=14) return ['autunno','primavera','inverno'];
+  if (t<=22) return ['primavera','autunno'];
+  return ['estate','primavera'];
+}
+function outerProb(w){
+  let p = w.temp<=13 ? 1 : w.temp<=17 ? .7 : w.temp<=21 ? .3 : .03;
+  if ((w.cond==='pioggia'||w.cond==='neve') && w.temp<=22) p = Math.max(p,.9);
+  return p;
+}
+function weatherTip(w){
+  if (w.cond==='neve') return '🧣 Nevica: copriti bene e scegli scarpe chiuse e calde.';
+  if (w.cond==='pioggia') return '☂️ Prevista pioggia: non dimenticare l\'ombrello, ed evita il camoscio!';
+  if (w.temp<=5) return '🧤 Fa proprio freddo: sciarpa e guanti.';
+  if (w.cond==='sole' && w.temp>=26) return '🕶️ Caldo e sole: occhiali da sole e tessuti leggeri.';
+  if (typeof w.max==='number' && typeof w.min==='number' && w.max-w.min>=9) return '🧥 Forte escursione oggi ('+w.min+'° → '+w.max+'°): vestiti a strati.';
+  if (w.temp>=15 && w.temp<=19) return '🧥 Mezza stagione: uno strato leggero da togliere fa comodo.';
+  return null;
+}
+function setManual(){ S.weather.manual = true; }
+
+/* ================= generatore ================= */
+function eligible(i, f){
+  const sOk = !f.seasons || !(i.seasons&&i.seasons.length) || i.seasons.some(s=>f.seasons.includes(s));
+  const stOk = !f.style || !(i.styles&&i.styles.length) || i.styles.includes(f.style);
+  const aOk = !f.aest || !(i.aest&&i.aest.length) || i.aest.includes(f.aest);
+  return sOk && stOk && aOk;
+}
+function byCat(list){
+  const p = Object.fromEntries(CATS.map(c=>[c.id,[]]));
+  for (const i of list) if (p[i.cat]) p[i.cat].push(i);
+  return p;
+}
+const canBuild = p => (p.top.length && p.bottom.length) || p.dress.length;
+const pick = a => a[Math.floor(Math.random()*a.length)];
+const hueDiff = (a,b) => { const d=Math.abs(a-b)%360; return d>180?360-d:d; };
+const ORDER = ['outer','top','dress','bottom','shoes','acc'];
+const sig = o => ORDER.map(k=>o[k]?o[k].id:'-').join('|');
+
+function recentlyWorn(days=4){
+  const lim = new Date(); lim.setDate(lim.getDate()-days); const limK = ymd(lim);
+  const set = new Set();
+  S.worn.forEach(w=>{ if (w.date>=limK) (w.itemIds||[]).forEach(id=>set.add(id)); });
+  return set;
+}
+function buildOne(pool, f, anchor){
+  const o = {};
+  const sep = pool.top.length && pool.bottom.length;
+  let useDress;
+  if (anchor && anchor.cat==='dress') useDress = true;
+  else if (anchor && (anchor.cat==='top'||anchor.cat==='bottom')) useDress = false;
+  else if (!pool.dress.length) useDress = false;
+  else if (!sep) useDress = true;
+  else useDress = Math.random() < pool.dress.length/(pool.dress.length+Math.min(pool.top.length,pool.bottom.length));
+  if (useDress) o.dress = pick(pool.dress); else { o.top = pick(pool.top); o.bottom = pick(pool.bottom); }
+  if (pool.shoes.length) o.shoes = pick(pool.shoes);
+  if (pool.outer.length && Math.random()<f.outerP) o.outer = pick(pool.outer);
+  if (pool.acc.length && Math.random()<.6) o.acc = pick(pool.acc);
+  if (anchor) o[anchor.cat] = anchor;
+  return o;
+}
+function scoreOne(o, f){
+  const all = ORDER.map(k=>o[k]).filter(Boolean);
+  const cols = all.map(i=>COLOR[i.color]||COLOR.grigio);
+  const patterns = cols.filter(c=>c.pattern).length;
+  const accents = [...new Set(cols.filter(c=>!c.neutral&&!c.pattern).map(c=>c.id))];
+  let s = 0, why;
+  if (accents.length===0){
+    s+=1.5; why = patterns ? 'La fantasia fa da protagonista su una base neutra' : 'Palette tutta neutra: pulita, elegante, senza rischi';
+  } else if (accents.length===1){
+    const c = COLOR[accents[0]]; const n = cols.filter(x=>x.id===c.id).length;
+    s+=2.5;
+    if (n>1){ s+=.8; why = cap(c.name)+' ripreso in più capi: look coordinato'; }
+    else why = 'Base neutra con un tocco di '+c.name;
+  } else if (accents.length===2){
+    const [a,b] = accents.map(x=>COLOR[x]); const d = hueDiff(a.hue,b.hue);
+    if (d<=40){ s+=2; why = 'Colori vicini, '+a.name+' e '+b.name+': effetto armonioso'; }
+    else if (d>=150){ s+=2; why = 'Contrasto complementare tra '+a.name+' e '+b.name; }
+    else if (d>=100){ s+=.5; why = 'Contrasto deciso tra '+a.name+' e '+b.name; }
+    else { s-=1.5; why = 'Accostamento audace: '+a.name+' e '+b.name; }
+  } else { s-=3; why = 'Tanti colori insieme: look molto vivace'; }
+  if (patterns>1){ s-=4; why = 'Più fantasie insieme: look da osare'; }
+  if (patterns===1 && accents.length>=2) s-=1.5;
+  if (f.style) s += all.filter(i=>i.styles&&i.styles.includes(f.style)).length*.3;
+  else { const cnt={}; all.forEach(i=>(i.styles||[]).forEach(st=>cnt[st]=(cnt[st]||0)+1)); s += Math.max(0,...Object.values(cnt))*.3; }
+  s += all.filter(i=>i.fav).length*.4;
+  s -= all.filter(i=>f.recent.has(i.id) && i!==f.anchor).length*1.2;
+  s += styleScore(o, all, cols, accents, patterns, f);
+  const tr = trendOf(all, cols);
+  if (tr) s += tr.bonus;
+  let liked = false;
+  if (f.model){
+    let ps=0, cs=0;
+    for (let a=0;a<all.length;a++) for (let b=a+1;b<all.length;b++){
+      ps += f.model.pair.get([all[a].id,all[b].id].sort().join('|'))||0;
+      cs += f.model.colp.get([all[a].color,all[b].color].sort().join('|'))||0;
+    }
+    s += Math.max(-3,Math.min(3,ps*.6)) + Math.max(-1.5,Math.min(1.5,cs*.2));
+    if (f.model.bad.has(sig(o))) s -= 6;
+    liked = ps>=1;
+  }
+  s += Math.random()*1.2;
+  return {score:s, why, trend: tr ? tr.label : null, liked};
+}
+function prefModel(){
+  const byId = Object.fromEntries(S.items.map(i=>[i.id,i]));
+  const pair=new Map(), colp=new Map(), bad=new Set();
+  const add=(ids,v)=>{
+    const its=(ids||[]).map(id=>byId[id]).filter(Boolean);
+    for (let a=0;a<its.length;a++) for (let b=a+1;b<its.length;b++){
+      const k=[its[a].id,its[b].id].sort().join('|'); pair.set(k,(pair.get(k)||0)+v);
+      const c=[its[a].color,its[b].color].sort().join('|'); colp.set(c,(colp.get(c)||0)+v);
+    }
+  };
+  S.feedback.forEach(fb=>{ add(fb.itemIds, fb.vote>0?1:-1); if (fb.vote<0 && fb.sig) bad.add(fb.sig); });
+  S.outfits.forEach(o=>add(o.itemIds, 1));   // gli outfit salvati contano come "mi piace"
+  return {pair, colp, bad};
+}
+async function voteOutfit(r, v){
+  const g = S.gen, k = sig(r.pieces);
+  if (g.votes[k]===v) return;
+  g.votes[k] = v;
+  await store.put('feedback',{id:'f'+uid8(), sig:k, itemIds:Object.values(r.pieces).map(i=>i.id), vote:v, aest:g.aest||null, createdAt:Date.now()});
+  if (v<0){
+    const core = c => c.pieces.dress ? c.pieces.dress.id : (c.pieces.top.id+'+'+c.pieces.bottom.id);
+    const shown = new Set(g.results.map(c=>sig(c.pieces)));
+    const idx = g.results.indexOf(r);
+    const fresh = c => !shown.has(sig(c.pieces)) && !g.votes[sig(c.pieces)];
+    const R = g.ranked||[];
+    const repl = R.find(c=>fresh(c) && !g.results.some(o=>core(o)===core(c))) || R.find(c=>fresh(c) && !g.results.some(o=>o!==r && core(o)===core(c))) || R.find(fresh);
+    if (idx>=0){ if (repl) g.results[idx]=repl; else g.results.splice(idx,1); }
+    toast('👎 Capito! Te ne propongo un altro');
+  } else toast('👍 Me lo ricorderò');
+  render();
+}
+function trendOf(all, cols){
+  const now = new Date().getMonth();
+  if (!TREND.months.includes(now)) return null;
+  const ids = new Set(cols.map(c=>c.id));
+  for (const [a,b] of TREND.pairs) if (ids.has(a) && ids.has(b)) return {bonus:1, label:'✨ Di tendenza '+TREND.label+': '+COLOR[a].name+' con '+COLOR[b].name};
+  if (cols.length>=3 && cols.every(c=>c.id==='nero')) return {bonus:.9, label:'✨ Di tendenza '+TREND.label+': total black'};
+  const hit = TREND.colors.find(c=>ids.has(c));
+  if (hit && all.some(i=>i.cat==='outer')) return {bonus:.7, label:'✨ Di tendenza '+TREND.label+': '+COLOR[hit].name+' e capospalla protagonista'};
+  if (hit) return {bonus:.5, label:'✨ Colore di stagione: '+COLOR[hit].name};
+  return null;
+}
+function styleScore(o, all, cols, accents, patterns, f){
+  let s = 0;
+  // coerenza di stile
+  if (f.aest) s += all.filter(i=>i.aest&&i.aest.includes(f.aest)).length*.5;
+  else { const cnt={}; all.forEach(i=>(i.aest||[]).forEach(a=>cnt[a]=(cnt[a]||0)+1)); s += Math.max(0,...Object.values(cnt))*.35; }
+  const fits = all.filter(i=>FIT_CATS.includes(i.cat));
+  const has = (a)=>all.some(i=>i.aest&&i.aest.includes(a));
+  const occSport = all.some(i=>(i.styles||[]).includes('sportivo') || (i.aest||[]).some(a=>a==='athleisure'||a==='street'));
+  switch (f.aest){
+    case 'baggy':
+      s += fits.filter(i=>i.fit==='larga').length*.8 - fits.filter(i=>i.fit==='aderente').length*.8;
+      if (o.shoes && (o.shoes.aest||[]).some(a=>a==='street'||a==='athleisure'||a==='baggy')) s += .8;
+      if (occSport===false && o.shoes && (o.shoes.aest||[]).some(a=>a==='elegante'||a==='oldmoney')) s -= .6; break;
+    case 'street':
+      s += fits.filter(i=>i.fit==='larga').length*.4;
+      if (accents.length===2) s += 1;            // più libertà con i colori
+      if (o.shoes && (o.shoes.aest||[]).some(a=>a==='street'||a==='athleisure')) s += .6; break;
+    case 'minimal':
+      s += accents.length===0 ? 1.5 : accents.length===1 ? 0 : -3; s -= patterns*2; break;
+    case 'elegante': case 'oldmoney': case 'chic':
+      if (accents.length<=1) s += 1; if (occSport) s -= 1.5; s -= patterns*.5;
+      if (f.aest==='oldmoney') s += cols.filter(c=>['navy','beige','cammello','bianco','marrone','verdebottiglia'].includes(c.id)).length*.3;
+      break;
+    case 'romantico': case 'coquette':
+      s += cols.filter(c=>['rosa','bianco','bordeaux','gialloburro','beige'].includes(c.id)).length*.35; if (occSport) s -= 1; break;
+    case 'rock':
+      s += cols.filter(c=>c.id==='nero').length*.4; break;
+    case 'boho':
+      s += cols.filter(c=>['marrone','cammello','oliva','ocra','beige','bordeaux'].includes(c.id)).length*.35 + (patterns===1?.5:0); break;
+    case 'y2k':
+      if (accents.length>=1) s += .6; if (accents.length===2) s += .6; break;
+    case 'athleisure':
+      if (has('athleisure') || all.some(i=>(i.styles||[]).includes('sportivo'))) s += .8; break;
+  }
+  return s;
+}
+function generate(){
+  const g = S.gen; g.error=null; g.relaxed=null;
+  const anchor = g.anchorId ? S.items.find(i=>i.id===g.anchorId) : null;
+  const avail = S.items.filter(i=>!i.laundry || i===anchor);
+  g.washing = S.items.filter(i=>i.laundry && i!==anchor).length;
+  const w = S.weather;
+  const f = {model:prefModel(), style:g.style, aest:g.aest, seasons:weatherSeasons(w.temp), outerP:outerProb(w), recent:recentlyWorn(), anchor};
+  let pool = byCat(avail.filter(i=>eligible(i,f)));
+  if (!canBuild(pool) && f.aest){
+    pool = byCat(avail.filter(i=>eligible(i,{seasons:f.seasons, style:f.style})));
+    g.relaxed = 'Pochi capi segnati come “'+AEST[f.aest]+'”: ho preso anche altri capi, dando la precedenza a quello stile.';
+  }
+  if (!canBuild(pool)){
+    pool = byCat(avail.filter(i=>eligible(i,{seasons:f.seasons})));
+    g.relaxed = (f.style||f.aest) ? 'Pochi capi per questa scelta: ho allargato a tutto l\'armadio adatto al meteo.' : null;
+    if (!canBuild(pool)){ pool = byCat(avail); g.relaxed = 'Pochi capi adatti a questa temperatura: ho usato tutto l\'armadio.'; }
+  }
+  if (f.aest){ // lo stile è obbligatorio per sopra/sotto/vestiti; per il resto è solo una preferenza
+    const soft = byCat(avail.filter(i=>eligible(i,{seasons:f.seasons, style:f.style})));
+    for (const k of ['shoes','outer','acc']) if (soft[k].length > pool[k].length) pool[k] = soft[k];
+  }
+  if (anchor && !pool[anchor.cat].includes(anchor)) pool[anchor.cat].push(anchor);
+  if (!canBuild(pool) || (anchor && (anchor.cat==='top'||anchor.cat==='bottom') && !(pool.top.length&&pool.bottom.length))){
+    g.results=null; g.error = 'Per creare un outfit servono almeno un capo "Sopra" e uno "Sotto", oppure un vestito intero.'; return;
+  }
+  const seen = new Map();
+  for (let n=0;n<500;n++){
+    const o = buildOne(pool,f,anchor); const k = sig(o);
+    if (!seen.has(k)) seen.set(k, {pieces:o, ...scoreOne(o,f)});
+  }
+  const ranked = [...seen.values()].sort((a,b)=>b.score-a.score);
+  const core = c => c.pieces.dress ? c.pieces.dress.id : (c.pieces.top.id+'+'+c.pieces.bottom.id);
+  const out = [];
+  for (const c of ranked){ if (!out.some(o=>core(o)===core(c))) out.push(c); if (out.length>=3) break; }
+  for (const c of ranked){ if (out.length>=3) break; if (!out.includes(c)) out.push(c); }
+  g.results = out; g.ranked = ranked;
+}
+
+/* ================= calendario: azioni ================= */
+async function markWorn(entry, dateKey=todayKey()){
+  const prev = S.worn.find(w=>w.id===dateKey);
+  const ok = await store.put('worn', {id:dateKey, date:dateKey, createdAt:Date.now(), ...entry});
+  if (ok) toast(prev ? '📅 Calendario aggiornato' : '📅 Segnato nel calendario');
+  return ok;
+}
+function lookEntry(look){ return {kind:'look', lookId:look.id, itemIds:[], why:null}; }
+function outfitEntry(pieces, why){ return {kind:'outfit', lookId:null, itemIds:Object.values(pieces).map(i=>i.id), why:why||null}; }
+
+/* ================= render ================= */
+function render(){
+  renderTabs();
+  const n = S.items.length;
+  const titles = {armadio:'Armadio', genera:'Outfit del giorno', look:'I miei look', calendario:'Calendario'};
+  document.getElementById('title').textContent = titles[S.tab];
+  document.getElementById('count').textContent =
+    S.tab==='armadio' ? (n ? n+(n===1?' capo':' capi')+' nel tuo armadio' : 'Il tuo guardaroba, abbinato per te') :
+    S.tab==='genera' ? 'In base al meteo di oggi' :
+    S.tab==='look' ? S.looks.length+' foto · '+S.outfits.length+' outfit salvati' :
+    'Cosa hai indossato, giorno per giorno';
+  const banner = document.getElementById('banner'); banner.replaceChildren();
+  const standalone = window.navigator.standalone || (window.matchMedia && matchMedia('(display-mode: standalone)').matches);
+  if (S.ready && !standalone && !lsGet('armadio-tip-home',false)) banner.append(h('div',{class:'banner',style:'display:flex;gap:8px;align-items:flex-start'}, h('span',{style:'flex:1'},'📲 Per installarla: tocca Condividi in Safari e poi “Aggiungi alla schermata Home”.'), h('button',{style:'border:0;background:none;font-size:18px;line-height:1',onclick:()=>{lsSet('armadio-tip-home',true);render();}},'×')));
+  if (S.dbError) banner.append(h('div',{class:'banner'},'Non riesco ad aprire l\'archivio sul telefono. Se usi la navigazione privata, aprila in una scheda normale.'));
+  const sd = S.ready ? specialToday() : null;
+  if (sd) banner.prepend(h('div',{class:'banner festa'}, sd.title));
+  if (S.ready && S.items.length>=3){
+    const lastB = lsGet('armadio-ultimo-backup',0), snooze = lsGet('armadio-backup-rimanda',0);
+    const firstAt = Math.min(...S.items.map(i=>i.createdAt||Date.now()));
+    const since = lastB || firstAt, days = Math.floor((Date.now()-since)/864e5);
+    if (Date.now()-snooze > 7*864e5 && days >= (lastB?30:7)){
+      banner.append(h('div',{class:'banner'},
+        lastB ? '💾 Il tuo ultimo backup è di '+days+' giorni fa. Fanne uno nuovo per non perdere capi e foto.' : '💾 Non hai ancora fatto un backup: salvalo in iCloud Drive per non perdere capi e foto.',
+        h('div',{class:'bact'}, h('button',{class:'btn sm primary',onclick:exportBackup},'Fai backup ora'), h('button',{class:'btn sm ghost',onclick:()=>{lsSet('armadio-backup-rimanda',Date.now());render();}},'Più tardi'))));
+    }
+  }
+  const main = document.getElementById('main');
+  if (!S.ready){ main.replaceChildren(h('div',{class:'loading'},'Apro l\'armadio…')); return; }
+  const v = {armadio:viewWardrobe, genera:viewGenerate, look:viewLooks, calendario:viewCalendar}[S.tab];
+  main.replaceChildren(v());
+}
+function go(tab){ S.tab=tab; render(); window.scrollTo({top:0}); }
+function renderTabs(){
+  const t = document.getElementById('tabs');
+  const mk = (id,icon,label)=>h('button',{class:S.tab===id?'on':'',onclick:()=>go(id)},h('i',null,icon),label);
+  t.replaceChildren(
+    mk('armadio','🧺','Armadio'), mk('genera','✨','Outfit'),
+    h('button',{class:'cam',onclick:()=>document.getElementById('lookInput').click()},h('i',null,'📸'),'Foto look'),
+    mk('look','♡','Look'), mk('calendario','📅','Calendario'));
+}
+
+/* ---------- Armadio ---------- */
+function viewWardrobe(){
+  const frag = h('div');
+  if (!S.items.length){
+    frag.append(h('div',{class:'empty'},
+      h('div',{class:'big'},'🧺'), h('h2',null,'Il tuo armadio è vuoto'),
+      h('p',null,'Aggiungi i tuoi capi con una foto, il colore e le occasioni in cui li indossi. Ne bastano pochi per iniziare: un paio di sopra, un sotto e delle scarpe.'),
+      h('button',{class:'btn primary',onclick:()=>openEditor()},'+ Aggiungi il primo capo')));
+    return frag;
+  }
+  const counts = byCat(S.items);
+  const washing = S.items.filter(i=>i.laundry);
+  frag.append(h('div',{class:'toolbar'},
+    h('button',{class:'btn primary',style:'width:100%',onclick:()=>openEditor()},'+ Aggiungi capo'),
+    h('div',{class:'chips'},
+      h('button',{class:'chip'+(S.filter==='all'?' on':''),onclick:()=>{S.filter='all';render();}},'Tutti · '+S.items.length),
+      CATS.filter(c=>counts[c.id].length).map(c=>h('button',{class:'chip'+(S.filter===c.id?' on':''),onclick:()=>{S.filter=c.id;render();}},c.icon+' '+counts[c.id].length)),
+      washing.length ? h('button',{class:'chip'+(S.filter==='laundry'?' on':''),onclick:()=>{S.filter='laundry';render();}},'🫧 In lavatrice · '+washing.length) : null)));
+  if (S.filter==='laundry' && !washing.length) S.filter='all';
+  const list = S.filter==='all' ? S.items : S.filter==='laundry' ? washing : S.items.filter(i=>i.cat===S.filter);
+  if (S.filter==='laundry') frag.append(h('button',{class:'btn',style:'width:100%;margin-bottom:12px',onclick:async()=>{ for (const it of washing) await store.put('items',{...it, laundry:false}); toast('✓ Tutto lavato e di nuovo disponibile'); }},'✓ Tutto lavato'));
+  frag.append(h('div',{class:'grid'}, list.map(item=>{
+    const tile = tileFor(item);
+    if (item.fav) tile.append(h('span',{class:'badge'},'♥'));
+    if (item.laundry) tile.append(h('span',{class:'wash'},'🫧 In lavatrice'));
+    const col = COLOR[item.color]||COLOR.grigio;
+    return h('div',{class:'card'+(item.laundry?' washing':''),onclick:()=>openEditor(item)},
+      tile,
+      h('div',{class:'meta'}, h('b',null,itemName(item)),
+        h('small',null,h('span',{class:'dot'+(col.pattern?' pattern':''),style:'background:'+col.hex}), cap(col.name)+' · '+((item.name&&item.name===kindLabel(item))?(CAT[item.cat]?.label||''):kindLabel(item)))),
+      h('div',{class:'cardrow'},
+        h('button',{class:'match',onclick:e=>{e.stopPropagation(); S.gen.anchorId=item.id; generate(); go('genera');}},'✨ Abbina'),
+        h('button',{class:'match',style:'flex:none;padding:6px 9px',title:item.laundry?'Segna come pulito':'Metti in lavatrice',onclick:async e=>{ e.stopPropagation(); if (await store.put('items',{...item, laundry:!item.laundry})){ S.gen.results=null; toast(item.laundry?'✓ Di nuovo disponibile':'🫧 In lavatrice: non lo propongo finché non è pulito'); } }}, item.laundry?'✓ Pulito':'🫧 Lava')));
+  })));
+  return frag;
+}
+
+/* ---------- Genera ---------- */
+function viewGenerate(){
+  const g = S.gen, w = S.weather, frag = h('div');
+  const anchor = g.anchorId ? S.items.find(i=>i.id===g.anchorId) : null;
+  const tip = weatherTip(w);
+  const condInfo = CONDS.find(c=>c.id===w.cond)||CONDS[1];
+  const tempEl = h('div',{class:'temp'}, w.temp+'°');
+  const manualCtl = h('div',{style:'margin-top:12px'},
+    h('div',{class:'chips',style:'margin-bottom:10px'}, CONDS.map(c=>h('button',{class:'chip'+(w.cond===c.id?' on':''),onclick:()=>{w.cond=c.id;setManual();g.results&&generate();render();}},c.icon+' '+c.label))),
+    h('div',{class:'weather'}, tempEl,
+      h('input',{type:'range',min:-5,max:40,step:1,value:w.temp,
+        oninput:e=>{ w.temp=+e.target.value; tempEl.textContent=w.temp+'°'; },
+        onchange:()=>{ setManual(); if(g.results) generate(); render(); }})));
+  let wxBody;
+  if (w.status==='loading' && !w.updated){
+    wxBody = h('div',{class:'wx'}, h('div',{class:'ic'},h('span',{class:'spin'},'⛅')), h('div',{class:'info'}, h('b',null,'Controllo il meteo…'), h('div',{class:'det'},'Uso la tua posizione')));
+  } else if (w.status==='error' && !w.updated){
+    wxBody = h('div',null, h('p',{class:'note',style:'margin:0 0 6px'}, w.msg||'Meteo non disponibile.'),
+      h('div',{class:'toolbar',style:'margin:0'}, h('button',{class:'btn sm',onclick:openSettings},'📍 Scegli la città'), h('button',{class:'btn sm ghost',onclick:()=>loadWeather(true)},'↻ Riprova')),
+      manualCtl);
+  } else {
+    const upd = w.updated ? new Date(w.updated) : null;
+    wxBody = h('div',null,
+      h('div',{class:'wx'},
+        h('div',{class:'ic'}, condInfo.icon),
+        h('div',{class:'info'},
+          h('div',{class:'place'}, (w.manual?'✏️ Impostato a mano':'📍 '+(w.place||'La tua zona'))+(upd&&!w.manual?' · '+pad(upd.getHours())+':'+pad(upd.getMinutes()):'')),
+          h('div',{style:'display:flex;align-items:baseline;gap:8px'}, h('span',{class:'temp',style:'font-size:36px;min-width:0'}, w.temp+'°'), h('b',null,condInfo.label)),
+          !w.manual && typeof w.min==='number' ? h('div',{class:'det'}, 'Percepita · min '+w.min+'° max '+w.max+'°'+(w.rainP!=null?' · pioggia '+w.rainP+'%':'')) : null),
+        h('button',{class:'iconbtn',title:'Aggiorna',onclick:()=>loadWeather(true)}, w.status==='loading'?h('span',{class:'spin'},'↻'):'↻')),
+      w.status==='error' ? h('div',{class:'hint'}, w.msg) : null,
+      h('button',{class:'linkbtn',onclick:()=>{w.showManual=!w.showManual;render();}}, w.showManual?'Chiudi':'Modifica a mano'),
+      w.showManual ? manualCtl : null);
+  }
+  frag.append(h('div',{class:'panel'},
+    h('div',{class:'sec'}, h('h3',null,'Meteo di oggi'), wxBody, tip ? h('div',{class:'tip'},tip) : null),
+    h('div',{class:'sec'}, h('h3',null,'Stile'),
+      h('div',{class:'chips scroll'},
+        h('button',{class:'chip'+(!g.aest?' on':''),onclick:()=>{g.aest='';render();}},'Qualsiasi'),
+        AESTS.map(a=>h('button',{class:'chip'+(g.aest===a.id?' on':''),onclick:()=>{g.aest=a.id;render();}},a.label)))),
+    h('div',{class:'sec'}, h('h3',null,'Occasione'),
+      h('div',{class:'chips scroll'},
+        h('button',{class:'chip'+(!g.style?' on':''),onclick:()=>{g.style='';render();}},'Qualsiasi'),
+        STYLES.map(s=>h('button',{class:'chip'+(g.style===s.id?' on':''),onclick:()=>{g.style=s.id;render();}},s.label)))),
+    anchor ? h('div',{class:'sec'}, h('span',{class:'anchor'},'Parto da: '+itemName(anchor), h('button',{title:'Rimuovi',onclick:()=>{g.anchorId=null;render();}},'×'))) : null,
+    h('div',{class:'sec'}, h('button',{class:'btn primary',style:'width:100%',disabled:!S.items.length,onclick:()=>{generate();render();}}, g.results?'↻ Altri outfit':'✨ Genera outfit'))));
+  if (!S.items.length){
+    frag.append(h('div',{class:'empty'},h('h2',null,'Prima riempi l\'armadio'),h('p',null,'Aggiungi qualche capo e poi torna qui per farti proporre gli abbinamenti.'),h('button',{class:'btn primary',onclick:()=>{go('armadio');openEditor();}},'+ Aggiungi capo')));
+    return frag;
+  }
+  if (g.error){ frag.append(h('div',{class:'empty'},h('h2',null,'Mancano dei pezzi'),h('p',null,g.error),h('button',{class:'btn primary',onclick:()=>openEditor()},'+ Aggiungi capo'))); return frag; }
+  if (!g.results){ frag.append(h('p',{class:'note'},'Ti propongo tre abbinamenti in base a meteo, stile, occasione, colori, tendenze e preferiti, evitando i capi che hai messo negli ultimi giorni.')); return frag; }
+  if (g.relaxed) frag.append(h('p',{class:'note'},g.relaxed));
+  if (g.washing) frag.append(h('p',{class:'note'},'🫧 '+g.washing+(g.washing===1?' capo è in lavatrice ed è escluso.':' capi sono in lavatrice e sono esclusi.')));
+  frag.append(h('div',{class:'outfits'}, g.results.map(r=>outfitCard(r.pieces, r.why, {
+    trend: r.trend, aest: g.aest, liked: r.liked, vote: g.votes[sig(r.pieces)], onVote: v=>voteOutfit(r, v),
+    onSave: async btn=>{
+      btn.disabled=true;
+      const ok = await store.put('outfits',{id:'o'+uid8(), itemIds:Object.values(r.pieces).map(i=>i.id), why:r.why, trend:r.trend||null, style:g.style||null, aest:g.aest||null, temp:w.temp, cond:w.cond, fav:false, createdAt:Date.now()});
+      if (ok){ btn.textContent='✓ Salvato'; toast('Outfit salvato nei Look'); } else btn.disabled=false;
+    },
+    onWear: ()=>markWorn(outfitEntry(r.pieces, r.why)),
+  }))));
+  return frag;
+}
+
+function pinterestURL(q){ return 'https://www.pinterest.com/search/pins/?q='+encodeURIComponent(q); }
+function inspoQuery(list, aest){
+  const parts = list.filter(i=>i.cat!=='acc').slice(0,3).map(i=>(i.name ? i.name : kindLabel(i))+' '+(COLOR[i.color]?.name||''));
+  return 'outfit '+(aest&&AEST[aest]?AEST[aest].toLowerCase()+' ':'')+parts.join(' ');
+}
+function inspoLink(q, label='💡 Ispirazione', cls='btn sm'){
+  return h('a',{class:cls, href:pinterestURL(q), target:'_blank', rel:'noopener'}, label);
+}
+function outfitCard(pieces, why, {onSave, onDelete, onWear, onFav, fav, tags, trend, aest, liked, vote, onVote}={}){
+  const list = ORDER.map(k=>pieces[k]).filter(Boolean);
+  const card = h('div',{class:'outfit'},
+    h('div',{class:'flat'}, list.map(i=>h('div',null, tileFor(i), h('div',{class:'lbl'},itemName(i))))),
+    h('div',{class:'palette'}, list.map(i=>{const c=COLOR[i.color]||COLOR.grigio; return h('span',{class:c.pattern?'pattern':'',style:'background:'+c.hex});})),
+    why ? h('p',{class:'why'}, why) : null,
+    trend ? h('div',{class:'trend'}, trend) : null,
+    liked ? h('div',{class:'trend liked'}, '💛 Simile ad abbinamenti che ti sono piaciuti') : null,
+    tags ? h('div',{class:'tags'},tags) : null);
+  const act = h('div',{class:'actions'});
+  if (onVote){ act.append(h('button',{class:'btn sm vote'+(vote>0?' on':''),title:'Mi piace',onclick:()=>onVote(1)},'👍'), h('button',{class:'btn sm vote'+(vote<0?' on':''),title:'Non mi piace',onclick:()=>onVote(-1)},'👎')); }
+  if (list.length) act.append(inspoLink(inspoQuery(list, aest)));
+  if (onDelete) act.append(armedButton('Elimina','Conferma',onDelete,'btn sm danger'));
+  if (onWear) act.append(h('button',{class:'btn sm',onclick:onWear},'📅 Indossato oggi'));
+  if (onFav) act.append(h('button',{class:'btn sm heart'+(fav?' on':''),onclick:onFav}, fav?'♥ Preferito':'♡ Preferito'));
+  if (onSave){ const b = h('button',{class:'btn sm',onclick:()=>onSave(b)},'♡ Salva'); act.append(b); }
+  if (act.childNodes.length) card.append(act);
+  return card;
+}
+
+/* ---------- Look (preferiti / foto / outfit) ---------- */
+function piecesFrom(ids){
+  const byId = Object.fromEntries(S.items.map(i=>[i.id,i]));
+  const pieces = {}; let missing=0;
+  (ids||[]).forEach(id=>{ const it=byId[id]; if(it) pieces[it.cat]=it; else missing++; });
+  return {pieces, missing};
+}
+function lookGrid(list){
+  return h('div',{class:'grid'}, list.map(l=>{
+    const src = photoSrc(l);
+    const tile = h('div',{class:'tile portrait'}, src ? h('img',{src,alt:'Look',loading:'lazy'}) : '📷');
+    tile.append(h('button',{class:'badge',onclick:async e=>{ e.stopPropagation(); await store.put('looks',{...l, fav:!l.fav}); }}, l.fav?'♥':'♡'));
+    const d = new Date(l.createdAt||Date.now());
+    return h('div',{class:'card',onclick:()=>openLook(l)}, tile,
+      h('div',{class:'meta'}, h('small',null, d.getDate()+' '+MONTHS[d.getMonth()]+(S.worn.some(w=>w.lookId===l.id)?' · 📅 indossato':''))));
+  }));
+}
+function savedOutfitList(list){
+  return h('div',{class:'outfits'}, list.map(o=>{
+    const {pieces, missing} = piecesFrom(o.itemIds);
+    const tags = [o.aest&&AEST[o.aest]?AEST[o.aest]:null, o.style?LABEL[o.style]:null, typeof o.temp==='number'?o.temp+'°':null, missing? missing+(missing===1?' capo rimosso':' capi rimossi'):null].filter(Boolean).join(' · ');
+    return outfitCard(pieces, typeof o.why==='string'?o.why:'', {tags, fav:!!o.fav, trend: typeof o.trend==='string'?o.trend:null, aest:o.aest,
+      onFav: ()=>store.put('outfits',{...o, fav:!o.fav}),
+      onWear: ()=>markWorn({kind:'outfit', lookId:null, itemIds:o.itemIds||[], why:o.why||null}),
+      onDelete: async()=>{ if(await store.remove('outfits',o)) toast('Outfit eliminato'); }});
+  }));
+}
+function viewLooks(){
+  const frag = h('div');
+  const segs = [['pref','♥ Preferiti'],['foto','📸 Foto'],['outfit','👗 Outfit']];
+  frag.append(h('div',{class:'seg'}, segs.map(([id,l])=>h('button',{class:S.lookSeg===id?'on':'',onclick:()=>{S.lookSeg=id;render();}},l))));
+  const camBtn = h('button',{class:'btn primary',onclick:()=>document.getElementById('lookInput').click()},'📸 Fai una foto al tuo look');
+  if (S.lookSeg==='foto'){
+    if (!S.looks.length){ frag.append(h('div',{class:'empty'},h('div',{class:'big'},'📸'),h('h2',null,'Nessuna foto ancora'),h('p',null,'Fatti una foto allo specchio con l\'outfit di oggi: la trovi qui e puoi metterla nei preferiti.'),camBtn)); return frag; }
+    frag.append(lookGrid(S.looks));
+  } else if (S.lookSeg==='outfit'){
+    if (!S.outfits.length){ frag.append(h('div',{class:'empty'},h('div',{class:'big'},'👗'),h('h2',null,'Nessun outfit salvato'),h('p',null,'Quando un abbinamento proposto ti piace, premi “Salva” e lo ritrovi qui.'),h('button',{class:'btn primary',onclick:()=>go('genera')},'✨ Genera outfit'))); return frag; }
+    frag.append(savedOutfitList(S.outfits));
+  } else {
+    const fl = S.looks.filter(l=>l.fav), fo = S.outfits.filter(o=>o.fav);
+    if (!fl.length && !fo.length){ frag.append(h('div',{class:'empty'},h('div',{class:'big'},'♥'),h('h2',null,'Ancora nessun preferito'),h('p',null,'Tocca il cuore su una foto o su un outfit salvato per tenerlo qui, a portata di mano.'),camBtn)); return frag; }
+    if (fl.length){ frag.append(h('div',{class:'h2',style:'margin-top:4px'},'Foto preferite'), lookGrid(fl)); }
+    if (fo.length){ frag.append(h('div',{class:'h2'},'Outfit preferiti'), savedOutfitList(fo)); }
+  }
+  return frag;
+}
+
+/* ---------- Calendario ---------- */
+function viewCalendar(){
+  const {y,m} = S.cal, frag = h('div');
+  const first = new Date(y,m,1), days = new Date(y,m+1,0).getDate();
+  const lead = (first.getDay()+6)%7;
+  const byDate = Object.fromEntries(S.worn.map(w=>[w.date,w]));
+  const looksById = Object.fromEntries(S.looks.map(l=>[l.id,l]));
+  const itemsById = Object.fromEntries(S.items.map(i=>[i.id,i]));
+  const tk = todayKey();
+  frag.append(h('div',{class:'calhead'},
+    h('button',{onclick:()=>{ S.cal = m===0?{y:y-1,m:11}:{y,m:m-1}; render(); }},'‹'),
+    h('h2',null, MONTHS[m]+' '+y),
+    h('button',{onclick:()=>{ S.cal = m===11?{y:y+1,m:0}:{y,m:m+1}; render(); }},'›')));
+  const cells = ['L','M','M','G','V','S','D'].map(d=>h('div',{class:'wd'},d));
+  for (let i=0;i<lead;i++) cells.push(h('div',{class:'day other'}));
+  let count=0; const used = {};
+  for (let d=1; d<=days; d++){
+    const key = y+'-'+pad(m+1)+'-'+pad(d), w = byDate[key];
+    const cell = h('button',{class:'day'+(key===tk?' today':''),onclick:()=>openDay(key)}, h('span',{class:'n'},d));
+    if (w){
+      count++;
+      (w.itemIds||[]).forEach(id=>used[id]=(used[id]||0)+1);
+      const look = w.lookId ? looksById[w.lookId] : null;
+      const src = photoSrc(look);
+      if (src) cell.append(h('img',{src,alt:'',loading:'lazy'}));
+      else {
+        const its = (w.itemIds||[]).map(id=>itemsById[id]).filter(Boolean);
+        cell.append(h('div',{class:'stripes'}, (its.length?its:[{color:'beige'}]).map(i=>h('span',{style:'background:'+(COLOR[i.color]||COLOR.beige).hex}))));
+      }
+    }
+    cells.push(cell);
+  }
+  frag.append(h('div',{class:'cal'}, cells));
+  const topId = Object.entries(used).sort((a,b)=>b[1]-a[1])[0];
+  const forgotten = S.items.filter(i=>{
+    const last = S.worn.filter(w=>(w.itemIds||[]).includes(i.id)).map(w=>w.date).sort().pop();
+    if (last) return (Date.now()-new Date(last).getTime()) > 30*864e5;
+    return (Date.now()-(i.createdAt||Date.now())) > 30*864e5;
+  });
+  frag.append(h('div',{class:'stats'},
+    h('div',{class:'stat'}, h('b',null,count), h('span',null,'giorni segnati')),
+    h('div',{class:'stat'}, h('b',null, topId&&itemsById[topId[0]] ? (CAT[itemsById[topId[0]].cat]?.icon||'⭐') : '–'), h('span',null, topId&&itemsById[topId[0]] ? 'Più usato: '+itemName(itemsById[topId[0]]) : 'Capo più usato')),
+    h('div',{class:'stat'}, h('b',null,forgotten.length), h('span',null,'capi dimenticati da 30+ giorni'))));
+  frag.append(h('p',{class:'note',style:'margin-top:14px'},'Tocca un giorno per segnare cosa hai indossato. Gli outfit proposti evitano i capi messi negli ultimi 4 giorni.'));
+  return frag;
+}
+function openDay(key){
+  const [y,m,d] = key.split('-').map(Number);
+  const w = S.worn.find(x=>x.id===key);
+  const sheet = openSheet(d+' '+MONTHS[m-1]);
+  const body = sheet.body;
+  if (w){
+    const look = w.lookId ? S.looks.find(l=>l.id===w.lookId) : null;
+    const src = photoSrc(look);
+    if (src) body.append(h('img',{class:'bigphoto',src,alt:'Look'}));
+    if (w.itemIds && w.itemIds.length){ const {pieces} = piecesFrom(w.itemIds); body.append(outfitCard(pieces, w.why)); }
+    if (!src && !(w.itemIds&&w.itemIds.length)) body.append(h('p',{class:'note'},'Il look di questo giorno è stato eliminato.'));
+    body.append(h('div',{class:'foot'}, armedButton('Rimuovi dal calendario','Conferma', async()=>{ if(await store.remove('worn',{id:key})){ toast('Rimosso'); sheet.close(); } }), h('div',{class:'spacer'}), h('button',{class:'btn ghost',onclick:sheet.close},'Chiudi')));
+    return;
+  }
+  if (!S.looks.length && !S.outfits.length){
+    body.append(h('p',{class:'note'},'Non c\'è ancora niente da segnare: fai una foto al tuo look o salva un outfit, poi torna qui.'));
+    body.append(h('button',{class:'btn primary',style:'width:100%',onclick:()=>{sheet.close();document.getElementById('lookInput').click();}},'📸 Fai una foto al look'));
+    return;
+  }
+  body.append(h('p',{class:'note'},'Cosa hai indossato? Scegli una foto o un outfit salvato.'));
+  const choose = async entry=>{ if(await markWorn(entry, key)) sheet.close(); };
+  if (S.looks.length){
+    body.append(h('div',{class:'field'}, h('span',{class:'lab'},'Le tue foto'),
+      h('div',{class:'picker'}, S.looks.slice(0,30).map(l=>{ const src=photoSrc(l); return h('button',{onclick:()=>choose(lookEntry(l))}, h('div',{class:'tile portrait'}, src?h('img',{src,alt:''}):'📷')); }))));
+  }
+  if (S.outfits.length){
+    body.append(h('div',{class:'field'}, h('span',{class:'lab'},'Outfit salvati'),
+      h('div',{class:'stack'}, S.outfits.slice(0,20).map(o=>{
+        const {pieces} = piecesFrom(o.itemIds); const list = ORDER.map(k=>pieces[k]).filter(Boolean);
+        return h('button',{class:'btn',style:'display:flex;gap:10px;align-items:center;text-align:left',onclick:()=>choose({kind:'outfit',lookId:null,itemIds:o.itemIds||[],why:o.why||null})},
+          h('div',{class:'palette',style:'width:70px;flex:none'}, list.map(i=>h('span',{style:'background:'+(COLOR[i.color]||COLOR.grigio).hex}))),
+          h('span',{style:'font-weight:500;font-size:14px'}, list.map(itemName).join(', ')));
+      }))));
+  }
+}
+
+/* ================= fogli ================= */
+function openSheet(title){
+  const root = document.getElementById('modalRoot');
+  const body = h('div');
+  const esc = e=>{ if(e.key==='Escape') close(); };
+  function close(){ root.replaceChildren(); document.body.style.overflow=''; document.removeEventListener('keydown',esc); }
+  document.addEventListener('keydown',esc);
+  document.body.style.overflow='hidden';
+  const scrim = h('div',{class:'scrim',onclick:e=>{ if(e.target===scrim) close(); }},
+    h('div',{class:'modal'}, h('div',{class:'grabber'}), h('h2',null,title), body));
+  root.replaceChildren(scrim);
+  return {body, close};
+}
+
+/* ---------- foto del look ---------- */
+document.getElementById('lookInput').addEventListener('change', async e=>{
+  const file = e.target.files[0]; e.target.value=''; if (!file) return;
+  toast('Carico la foto…');
+  let r;
+  let key;
+  try{ r = await processPhoto(file, false); key = await store.putPhoto(r.blob); }catch(err){ toast('Non riesco a salvare questa immagine'); return; }
+  const look = {id:'l'+uid8(), photoKey:key, fav:false, createdAt:Date.now()};
+  if (!await store.put('looks', look)){ await store.deletePhoto(key); return; }
+  r.preview = photoSrc(look) || r.preview;
+  document.getElementById('toastRoot').replaceChildren();
+  showMascot('look');
+  openNewLook(look, r.preview);
+});
+function openNewLook(look, preview){
+  const sheet = openSheet('Nuovo look 📸');
+  let wornToday = !S.worn.some(w=>w.id===todayKey());
+  const wearChip = h('button',{type:'button',class:'chip'+(wornToday?' on':''),onclick:()=>{ wornToday=!wornToday; wearChip.className='chip'+(wornToday?' on':''); wearChip.textContent=(wornToday?'✓ ':'')+'📅 L\'ho indossato oggi'; }}, (wornToday?'✓ ':'')+'📅 L\'ho indossato oggi');
+  const finish = async fav=>{
+    if (fav) await store.put('looks', {...look, fav:true});
+    if (wornToday) await markWorn(lookEntry(look));
+    else toast(fav?'♥ Aggiunto ai preferiti':'Salvato nelle foto');
+    sheet.close(); S.lookSeg = fav?'pref':'foto'; go('look');
+  };
+  sheet.body.append(
+    h('div',{class:'stack',style:'margin-bottom:12px'},
+      h('button',{class:'btn primary',onclick:()=>finish(true)},'♥ Metti nei preferiti'),
+      h('button',{class:'btn',onclick:()=>finish(false)},'Lascia nelle foto')),
+    h('div',{class:'field'}, wearChip),
+    h('img',{class:'bigphoto',src:preview,alt:'Il tuo look'}),
+    h('div',{class:'mascot-room'}));
+}
+function openLook(l){
+  const sheet = openSheet('Il tuo look');
+  const src = photoSrc(l);
+  const d = new Date(l.createdAt||Date.now());
+  sheet.body.append(
+    src ? h('img',{class:'bigphoto',src,alt:'Look'}) : null,
+    h('p',{class:'note'}, 'Foto del '+d.getDate()+' '+MONTHS[d.getMonth()]+' '+d.getFullYear()),
+    h('div',{class:'stack'},
+      h('button',{class:'btn heart'+(l.fav?' on':''),onclick:async()=>{ if(await store.put('looks',{...l,fav:!l.fav})){ toast(l.fav?'Tolto dai preferiti':'♥ Aggiunto ai preferiti'); sheet.close(); } }}, l.fav?'♥ Nei preferiti (togli)':'♡ Metti nei preferiti'),
+      h('button',{class:'btn',onclick:async()=>{ if(await markWorn(lookEntry(l))) sheet.close(); }},'📅 Indossato oggi'),
+      armedButton('Elimina foto','Conferma eliminazione', async()=>{
+        if (await store.remove('looks', l)){
+          for (const w of S.worn.filter(w=>w.lookId===l.id)) await store.remove('worn',{id:w.id});
+          toast('Foto eliminata'); sheet.close();
+        }
+      })));
+}
+
+/* ---------- editor capo ---------- */
+function openEditor(existing){
+  const d = existing ? JSON.parse(JSON.stringify(existing)) : {id:'i'+uid8(), name:'', cat:S.filter!=='all'?S.filter:'top', color:'nero', seasons:[], styles:[], fav:false, photoKey:null, createdAt:Date.now()};
+  let newBlob = null, removePhoto = false;
+  let srcCanvas = null, flatCanvas = null, bgState = null, detected = null, working = false;
+  const recog = {running:false, msg:'', alts:[], res:null, autoName:null};
+  d.seasons = d.seasons||[]; d.styles = d.styles||[]; d.aest = d.aest||[];
+  if (existing && d.kind && KIND[d.kind]) recog.alts = [d.kind];
+  const oldPhotoKey = existing ? existing.photoKey : null;
+  let preview = photoSrc(d), busy=false;
+  const sheet = openSheet(existing?'Modifica capo':'Nuovo capo');
+  const fileIn = h('input',{type:'file',accept:'image/*',style:'display:none',onchange:async()=>{
+    const f = fileIn.files[0]; fileIn.value=''; if(f) await handleBlob(f);
+  }});
+  async function handleBlob(f){
+    busy=true; draw();
+    try{
+      const img = await loadImage(f);
+      removePhoto = false; detected = null;
+      const native = cutoutFromAlpha(img);                 // PNG già ritagliato (es. "Copia soggetto" di iPhone)
+      if (native){ srcCanvas = null; flatCanvas = null; await setCanvas(native, true); bgState = 'native'; }
+      else { srcCanvas = drawScaled(img, 1000); flatCanvas = drawContain(img, 800); await applyCut(true); }
+      showMascot('item');
+    }catch(e){ toast('Non riesco a leggere questa immagine'); }
+    busy=false; draw();
+    if (preview && lsGet('armadio-ai-ready',false)) setTimeout(()=>recognize(true),60);   // se il modello è già sul telefono, riconosce da solo
+  }
+  let lastP = 0;
+  function applyKind(id, replaceAll){
+    const k = KIND[id]; if (!k) return;
+    const prevAuto = recog.autoName;
+    d.kind = id; d.cat = k.cat;
+    if (!d.name || d.name===prevAuto){ d.name = k.it; nameIn.value = k.it; recog.autoName = k.it; }
+    if (replaceAll || !d.seasons.length) d.seasons = [...k.seas];
+    if (replaceAll || !d.styles.length) d.styles = [...k.occ];
+    const aest = recog.res ? pickStyles(k, recog.res.styleP) : k.aest.slice(0,2);
+    if (replaceAll || !d.aest.length) d.aest = aest;
+    if (FIT_CATS.includes(k.cat) && (replaceAll || !d.fit)) d.fit = d.aest.includes('baggy') ? 'larga' : k.fit;
+    if (!FIT_CATS.includes(k.cat)) d.fit = null;
+  }
+  async function recognize(auto){
+    if (recog.running || !preview) return;
+    if (!AI.vm && !lsGet('armadio-ai-ready',false)){
+      if (auto) return;
+      if (!confirm('Per riconoscere tipo di capo e stile scarico sul telefono un piccolo modello di intelligenza artificiale (circa 150 MB, una volta sola). Meglio col Wi-Fi. Procedo?')) return;
+    }
+    recog.running = true; recog.msg = 'Preparo il riconoscimento…'; recog.alts = []; draw();
+    try{
+      await aiLoad(p=>{ const now=Date.now(); if (now-lastP>500){ lastP=now; recog.msg='Scarico il modello (solo la prima volta): '+p; draw(); } });
+      recog.msg = 'Guardo la foto…'; draw();
+      const r = await aiClassify(await whiteCanvasFromURL(preview));
+      recog.res = r; recog.alts = r.kinds.slice(0,4).map(k=>k.id);
+      applyKind(r.kinds[0].id, !!d.kind);
+      const top = r.kinds[0], k = KIND[top.id], pct = Math.round(top.p*100);
+      recog.msg = (pct>=35 ? '✨ Sembra: ' : '🤔 Non sono sicuro, forse: ')+k.it+' ('+pct+'%) · stile '+d.aest.map(a=>AEST[a]).join(' + ')+'. Se non è giusto, tocca un altro tipo qui sotto.';
+    }catch(e){
+      console.error(e);
+      recog.msg = 'Non sono riuscito a usare il riconoscimento (serve internet la prima volta). Puoi compilare a mano: '+((e&&e.message)||'errore').slice(0,80);
+    }
+    recog.running = false; draw();
+  }
+  async function pasteCut(){
+    if (!navigator.clipboard || !navigator.clipboard.read){ toast('Qui non posso leggere gli Appunti: tieni premuto nel campo Nome e scegli Incolla'); return; }
+    try{
+      const items = await navigator.clipboard.read();
+      for (const it of items){ const t = it.types.find(x=>x.startsWith('image/')); if (t){ await handleBlob(await it.getType(t)); return; } }
+      toast('Negli Appunti non c\'è nessuna immagine. In Foto tieni premuto sul capo e tocca Copia.');
+    }catch(e){ toast('Non riesco a leggere gli Appunti. Tieni premuto nel campo Nome e scegli Incolla.'); }
+  }
+  const nameIn = h('input',{type:'text',value:d.name,placeholder:'es. Camicia di lino',maxLength:60,oninput:()=>{d.name=nameIn.value;},
+    onpaste:e=>{ const f=[...((e.clipboardData&&e.clipboardData.files)||[])].find(x=>x.type.startsWith('image/')); if(f){ e.preventDefault(); handleBlob(f); } }});
+  const body = h('div');
+  async function setCanvas(cv, isCut){
+    newBlob = await canvasBlob(cv, isCut?'image/png':'image/jpeg', 0.86);
+    preview = URL.createObjectURL(newBlob);
+    d.cutout = !!isCut;
+    const col = detectColor(cv, !!isCut);
+    if (col){ d.color = col; detected = col; }
+  }
+  async function applyCut(auto){
+    let cut = null;
+    try{ cut = removeBackground(srcCanvas); }catch(e){ cut = null; }
+    if (cut){ await setCanvas(cut, true); bgState = 'removed'; }
+    else { if (auto && flatCanvas) await setCanvas(flatCanvas, false); bgState = 'failed'; }
+  }
+  async function cutExisting(){
+    working = true; draw();
+    try{ if (!srcCanvas){ srcCanvas = await canvasFromURL(preview); if (!flatCanvas) flatCanvas = srcCanvas; } await applyCut(false); }
+    catch(e){ bgState = 'failed'; }
+    working = false; draw();
+  }
+  const toggle = (arr,v)=>{ const i=arr.indexOf(v); if(i>=0) arr.splice(i,1); else arr.push(v); };
+  function draw(){
+    const ptile = preview ? h('div',{class:'tile',onclick:()=>fileIn.click()},h('img',{src:preview,alt:'',class:d.cutout?'cut':null})) :
+      h('div',{class:'tile',onclick:()=>fileIn.click(),style:'background:'+(COLOR[d.color]?.hex||'#ddd')},busy?'…':CAT[d.cat].icon);
+    body.replaceChildren(
+      h('div',{class:'field photo'}, ptile,
+        h('div',null,
+          h('button',{class:'btn sm',type:'button',disabled:busy,onclick:()=>fileIn.click()}, busy?'Carico…':(preview?'Cambia foto':'📷 Scatta o scegli')),
+          preview ? h('button',{class:'btn sm ghost',type:'button',onclick:()=>{newBlob=null;removePhoto=true;preview=null;srcCanvas=null;flatCanvas=null;bgState=null;detected=null;d.cutout=false;draw();}},'Rimuovi') : null,
+          preview && !d.cutout ? h('button',{class:'btn sm',type:'button',disabled:working,onclick:cutExisting}, working?'Ritaglio…':'✂️ Togli sfondo') : null,
+          preview && d.cutout && flatCanvas ? h('button',{class:'btn sm ghost',type:'button',onclick:async()=>{ await setCanvas(flatCanvas,false); bgState='restored'; draw(); }},'Ripristina sfondo') : null,
+          h('button',{class:'btn sm'+(bgState==='failed'?' primary':' ghost'),type:'button',disabled:busy,onclick:pasteCut},'📋 Incolla ritaglio'),
+          h('div',{class:'hint'},
+            bgState==='removed' ? '✂️ Sfondo rimosso automaticamente. Se non ti convince: Ripristina sfondo, oppure usa il ritaglio dell\'iPhone (vedi sotto).' :
+            bgState==='native' ? '✂️ Ritaglio dell\'iPhone importato.' :
+            bgState==='failed' ? 'Questa foto è troppo difficile da ritagliare in automatico, quindi ho tenuto l\'originale. Per un ritaglio perfetto: in Foto tieni premuto sul capo finché si illumina, tocca Copia, poi qui tocca “📋 Incolla ritaglio”.' :
+            'Facoltativa: su fondo chiaro e uniforme tolgo lo sfondo da solo. Per un ritaglio perfetto: in Foto tieni premuto sul capo → Copia → qui “📋 Incolla ritaglio”.'))),
+      preview ? h('div',{class:'field'},
+        h('button',{class:'btn sm'+(!d.kind?' primary':''),type:'button',disabled:busy||recog.running,onclick:()=>recognize(false)}, recog.running?'Riconosco…':(d.kind&&recog.res?'✨ Riconosci di nuovo':'✨ Riconosci capo e stile')),
+        h('div',{class:'hint'}, recog.msg || 'Riconosco tipo di capo, stile, stagioni e vestibilità dalla foto. La prima volta scarica un modello (circa 150 MB): meglio col Wi-Fi.'),
+        recog.res && recog.alts.length>1 ? h('div',{class:'chips',style:'margin-top:8px'}, recog.alts.filter(id=>KIND[id]).map(id=>h('button',{type:'button',class:'chip'+(d.kind===id?' on':''),onclick:()=>{ applyKind(id,true); recog.msg='✨ '+KIND[id].it+' · stile '+d.aest.map(a=>AEST[a]).join(' + ')+'.'; draw(); }},KIND[id].it))) : null) : null,
+      h('div',{class:'field'}, h('label',null,'Nome'), nameIn),
+      h('div',{class:'field'}, h('span',{class:'lab'},'Categoria'),
+        h('div',{class:'chips'}, CATS.map(c=>h('button',{type:'button',class:'chip'+(d.cat===c.id?' on':''),onclick:()=>{d.cat=c.id; if(d.kind&&KIND[d.kind]&&KIND[d.kind].cat!==c.id) d.kind=null; draw();}},c.icon+' '+c.label)))),
+      h('div',{class:'field'}, h('span',{class:'lab'},'Colore principale: '+cap(COLOR[d.color]?.name||'')),
+        detected ? h('div',{class:'hint',style:'margin:-2px 0 8px'},'🎨 Rilevato dalla foto: '+cap(COLOR[detected]?.name||'')+'. Se non è giusto, toccane un altro.') : null,
+        h('div',{class:'swatches'}, COLORS.map(c=>h('button',{type:'button',title:cap(c.name),class:'sw'+(d.color===c.id?' on':'')+(c.pattern?' pattern':''),style:'background:'+c.hex,onclick:()=>{d.color=c.id;draw();}})))),
+      h('div',{class:'field'}, h('span',{class:'lab'},'Stagioni'),
+        h('div',{class:'chips'}, SEASONS.map(s=>h('button',{type:'button',class:'chip'+(d.seasons.includes(s.id)?' on':''),onclick:()=>{toggle(d.seasons,s.id);draw();}},s.label))),
+        h('div',{class:'hint'},'Nessuna selezione = va bene tutto l\'anno.')),
+      h('div',{class:'field'}, h('span',{class:'lab'},'Stile'),
+        h('div',{class:'chips'}, AESTS.map(a=>h('button',{type:'button',class:'chip'+(d.aest.includes(a.id)?' on':''),onclick:()=>{toggle(d.aest,a.id);draw();}},a.label))),
+        h('div',{class:'hint'},'Puoi sceglierne più di uno. Nessuna selezione = va bene con ogni stile.')),
+      FIT_CATS.includes(d.cat) ? h('div',{class:'field'}, h('span',{class:'lab'},'Vestibilità'),
+        h('div',{class:'chips'}, FITS.map(x=>h('button',{type:'button',class:'chip'+(d.fit===x.id?' on':''),onclick:()=>{d.fit = d.fit===x.id ? null : x.id; draw();}},x.label))),
+        h('div',{class:'hint'},'Serve soprattutto per gli outfit Baggy / Oversize e Streetwear.')) : null,
+      h('div',{class:'field'}, h('span',{class:'lab'},'Occasioni'),
+        h('div',{class:'chips'}, STYLES.map(s=>h('button',{type:'button',class:'chip'+(d.styles.includes(s.id)?' on':''),onclick:()=>{toggle(d.styles,s.id);draw();}},s.label))),
+        h('div',{class:'hint'},'Nessuna selezione = adatto a qualsiasi occasione.')),
+      existing ? h('div',{class:'field'}, inspoLink('outfit con '+itemName(d)+(d.aest[0]?' '+AEST[d.aest[0]].toLowerCase():''), '💡 Come abbinarlo? Ispirazione su Pinterest', 'btn sm')) : null,
+      h('div',{class:'field'}, h('div',{class:'chips'},
+          h('button',{type:'button',class:'chip'+(d.fav?' on':''),onclick:()=>{d.fav=!d.fav;draw();}}, d.fav?'♥ Capo preferito':'♡ Segna come preferito'),
+          h('button',{type:'button',class:'chip'+(d.laundry?' on':''),onclick:()=>{d.laundry=!d.laundry;draw();}}, d.laundry?'🫧 In lavatrice':'🫧 Metti in lavatrice')),
+        h('div',{class:'hint'},'I preferiti compaiono più spesso negli outfit; i capi in lavatrice non vengono proposti.')),
+      footer());
+  }
+  function footer(){
+    const f = h('div',{class:'foot'});
+    if (existing) f.append(armedButton('Elimina','Conferma', async()=>{
+      if (await store.remove('items', existing)){ if(S.gen.anchorId===existing.id) S.gen.anchorId=null; S.gen.results=null; toast('Capo eliminato'); sheet.close(); }
+    }));
+    f.append(h('div',{class:'spacer'}), h('button',{type:'button',class:'btn ghost',onclick:sheet.close},'Annulla'));
+    const save = h('button',{type:'button',class:'btn primary',disabled:busy,onclick:async()=>{
+      save.disabled=true; d.name = nameIn.value.trim();
+      let createdKey = null;
+      try{
+        if (newBlob){ createdKey = await store.putPhoto(newBlob); d.photoKey = createdKey; }
+        else if (removePhoto) d.photoKey = null;
+      }catch(e){ toast('Memoria piena: non riesco a salvare la foto'); save.disabled=false; return; }
+      if (await store.put('items', d)){
+        if (oldPhotoKey && oldPhotoKey!==d.photoKey) await store.deletePhoto(oldPhotoKey);
+        S.gen.results=null; toast(existing?'Capo aggiornato':'Capo aggiunto'); sheet.close();
+      } else { if (createdKey) await store.deletePhoto(createdKey); save.disabled=false; }
+    }}, existing?'Salva':'Aggiungi');
+    f.append(save);
+    return f;
+  }
+  draw();
+  sheet.body.append(body, fileIn);
+  if (!existing) setTimeout(()=>nameIn.focus(),300);
+}
+
+/* ================= impostazioni e backup ================= */
+function openSettings(){
+  const sheet = openSheet('Impostazioni');
+  const st = settings();
+  const res = h('div',{class:'results'});
+  const cityIn = h('input',{type:'text',placeholder:'Cerca una città, es. Milano',value:''});
+  const search = async()=>{
+    const q = cityIn.value.trim(); if (!q) return;
+    res.replaceChildren(h('div',{class:'hint'},'Cerco…'));
+    try{
+      const r = await fetch('https://geocoding-api.open-meteo.com/v1/search?count=6&language=it&name='+encodeURIComponent(q));
+      const j = await r.json(); const list = j.results||[];
+      if (!list.length){ res.replaceChildren(h('div',{class:'hint'},'Nessuna città trovata.')); return; }
+      res.replaceChildren(...list.map(c=>h('button',{class:'btn sm',style:'text-align:left',onclick:()=>{
+        saveSettings({...settings(), city:{name:c.name, lat:c.latitude, lon:c.longitude}});
+        toast('📍 Città impostata: '+c.name); sheet.close(); loadWeather(true);
+      }}, c.name+(c.admin1?', '+c.admin1:'')+(c.country_code&&c.country_code!=='IT'?' ('+c.country_code+')':''))));
+    }catch(e){ res.replaceChildren(h('div',{class:'hint'},'Ricerca non disponibile: controlla la connessione.')); }
+  };
+  cityIn.addEventListener('keydown',e=>{ if(e.key==='Enter'){ e.preventDefault(); search(); } });
+  const importIn = h('input',{type:'file',accept:'application/json,.json',style:'display:none',onchange:()=>{ const f=importIn.files[0]; importIn.value=''; if(f) confirmImport(f, sheet); }});
+  sheet.body.append(
+    h('div',{class:'field'}, h('span',{class:'lab'},'📍 Posizione per il meteo'),
+      h('p',{class:'note',style:'margin:0 0 8px'}, st.city ? 'Uso la città: '+st.city.name : 'Uso la posizione del telefono.'),
+      st.city ? h('button',{class:'btn sm',style:'margin-bottom:8px',onclick:()=>{ saveSettings({...settings(), city:null}); toast('Uso la posizione del telefono'); sheet.close(); loadWeather(true); }},'Usa la posizione del telefono') : null,
+      h('div',{style:'display:flex;gap:8px'}, cityIn, h('button',{class:'btn sm',onclick:search},'Cerca')), res),
+    h('div',{class:'field'}, h('span',{class:'lab'},'💾 Backup'),
+      h('p',{class:'note',style:'margin:0 0 8px'},'Capi, foto e calendario sono salvati solo su questo iPhone. Fai un backup ogni tanto e conservalo in File o iCloud Drive: se cambi telefono o cancelli l\'app, lo ripristini da qui.'),
+      h('div',{class:'stack'},
+        h('button',{class:'btn primary',onclick:exportBackup},'Esporta backup'),
+        h('button',{class:'btn',onclick:()=>importIn.click()},'Ripristina da backup'))),
+    importIn,
+    h('p',{class:'hint',style:'text-align:center;margin-top:10px'},'Meteo: Open-Meteo.com · '+S.items.length+' capi · '+S.looks.length+' foto'));
+}
+const blobToDataURL = b => new Promise((res,rej)=>{ const fr=new FileReader(); fr.onload=()=>res(fr.result); fr.onerror=rej; fr.readAsDataURL(b); });
+async function exportBackup(){
+  toast('Preparo il backup…');
+  try{
+    const photos = {};
+    for (const [k,blob] of await idb.entries('photos')) photos[k] = await blobToDataURL(blob);
+    const data = {app:'armadio', version:1, exportedAt:new Date().toISOString(), ...Object.fromEntries(COLS.map(c=>[c,S[c]])), photos};
+    const name = 'armadio-backup-'+todayKey()+'.json';
+    const blob = new Blob([JSON.stringify(data)], {type:'application/json'});
+    const file = new File([blob], name, {type:'application/json'});
+    if (navigator.canShare && navigator.canShare({files:[file]})){
+      try{ await navigator.share({files:[file], title:'Backup Armadio'}); lsSet('armadio-ultimo-backup',Date.now()); toast('💾 Backup fatto'); render(); return; }
+      catch(e){ if (e && e.name==='AbortError') return; }
+    }
+    const a = h('a',{href:URL.createObjectURL(blob), download:name}); document.body.append(a); a.click();
+    lsSet('armadio-ultimo-backup',Date.now()); render();
+    setTimeout(()=>{ URL.revokeObjectURL(a.href); a.remove(); }, 4000);
+  }catch(e){ toast('Backup non riuscito'); }
+}
+function confirmImport(file, prevSheet){
+  prevSheet.close();
+  const sheet = openSheet('Ripristinare il backup?');
+  sheet.body.append(
+    h('p',{class:'note'},'Il contenuto attuale dell\'app verrà sostituito con quello del file “'+file.name+'”.'),
+    h('div',{class:'stack'}, armedButton('Sostituisci tutto','Sei sicura? Conferma', async()=>{ await importBackup(file); sheet.close(); }, 'btn primary'),
+      h('button',{class:'btn ghost',onclick:sheet.close},'Annulla')));
+}
+async function importBackup(file){
+  let data;
+  try{ data = JSON.parse(await file.text()); }catch(e){ toast('File non valido'); return; }
+  if (!data || data.app!=='armadio'){ toast('Questo non è un backup di Armadio'); return; }
+  try{
+    for (const c of [...COLS,'photos']) await idb.run(c,'readwrite',s=>s.clear());
+    photoURLs.forEach(u=>URL.revokeObjectURL(u)); photoURLs.clear();
+    for (const [k,url] of Object.entries(data.photos||{})){
+      if (typeof url!=='string' || !url.startsWith('data:image/')) continue;
+      const blob = await (await fetch(url)).blob();
+      await idb.run('photos','readwrite',s=>s.put(blob,k)); photoURLs.set(k, URL.createObjectURL(blob));
+    }
+    for (const c of COLS){
+      const list = Array.isArray(data[c]) ? data[c].filter(x=>x && typeof x.id==='string') : [];
+      await idb.run(c,'readwrite',s=>{ list.forEach(x=>s.put(x)); return null; });
+      S[c] = list; sortCol(c);
+    }
+    S.gen.results=null; toast('✅ Backup ripristinato'); render();
+  }catch(e){ toast('Ripristino non riuscito'); }
+}
+
+/* ================= avvio ================= */
+document.getElementById('gear').addEventListener('click', openSettings);
+document.addEventListener('visibilitychange', ()=>{ if (document.visibilityState==='visible' && S.ready && !S.weather.manual) loadWeather(false); });
+if ('serviceWorker' in navigator) window.addEventListener('load', ()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+render();
+store.init();
+</script>
+</body>
+</html>
